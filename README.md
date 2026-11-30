@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" alt="Ivan Wang, Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:16191F,100:2C3A52&height=200&section=header&text=Ivan%20Wang&fontSize=60&fontColor=ECEEF1&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer&descSize=18&descAlignY=57">
+<img width="100%" alt="Ivan Wang, Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=ECEEF1&height=200&section=header&text=Ivan%20Wang&fontSize=60&fontColor=16191F&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer&descSize=18&descAlignY=57">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&pause=1200&color=7FB3E0&center=true&vCenter=true&width=700&height=44&lines=SDE+intern+at+AWS%2C+summer+2026;CS+B.S.%2FM.S.+at+UMD+%E2%80%94+graduating+May+2027;Open+to+new-grad+software+engineering+roles">
-  <img alt="SDE intern at AWS, summer 2026. CS B.S./M.S. at UMD, graduating May 2027. Open to new-grad software engineering roles." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&pause=1200&color=1E4B7A&center=true&vCenter=true&width=700&height=44&lines=SDE+intern+at+AWS%2C+summer+2026;CS+B.S.%2FM.S.+at+UMD+%E2%80%94+graduating+May+2027;Open+to+new-grad+software+engineering+roles">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&pause=1200&color=ECEEF1&center=true&vCenter=true&width=700&height=44&lines=SDE+intern+at+AWS%2C+summer+2026;CS+B.S.%2FM.S.+at+UMD+%E2%80%94+graduating+May+2027;Open+to+new-grad+software+engineering+roles">
+  <img alt="SDE intern at AWS, summer 2026. CS B.S./M.S. at UMD, graduating May 2027. Open to new-grad software engineering roles." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&pause=1200&color=2C3A52&center=true&vCenter=true&width=700&height=44&lines=SDE+intern+at+AWS%2C+summer+2026;CS+B.S.%2FM.S.+at+UMD+%E2%80%94+graduating+May+2027;Open+to+new-grad+software+engineering+roles">
 </picture>
 
 <p>
