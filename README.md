@@ -1,5 +1,5 @@
-<a href="https://iwang-1.github.io/"><img src="assets/hero.png" alt="Ivan Wang. Previously SDE intern at AWS, EC2 Networking, summer 2026. Studying CS B.S./M.S. at Maryland, graduating May 2027. Looking for new-grad software roles anywhere in the US." width="100%"></a>
+<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. SDE intern at AWS. CS B.S./M.S. at Maryland, graduating May 2027. Looking for new-grad software roles, anywhere in the US." width="100%"></a>
 
-I build systems from scratch and write the test harness before the thing it judges: a [Raft key-value store](https://github.com/iwang-1/parallax-kv), an [LSM storage engine](https://github.com/iwang-1/accretion-db), and a [vector search engine](https://github.com/iwang-1/lodestone). Every number in those repos comes from a benchmark committed alongside it.
+Hi, I'm Ivan. I'm finishing a computer science degree at Maryland, and I interned at AWS. I learn best by building the real thing from scratch, so I made a [database that doesn't lose your data if the power cuts out](https://github.com/iwang-1/accretion-db), a [data store spread across several machines that stays correct when some of them crash](https://github.com/iwang-1/parallax-kv), and a [search engine that finds the most similar items fast](https://github.com/iwang-1/lodestone). Each one comes with tests and measurements you can re-run yourself.
 
 [Portfolio](https://iwang-1.github.io/) · [LinkedIn](https://www.linkedin.com/in/ivanwang1) · [Email](mailto:ivanwang8989@gmail.com)
