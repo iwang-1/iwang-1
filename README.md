@@ -86,10 +86,10 @@ Sets up AWS-style queues, databases and permissions as code, and rolls out a new
 </td>
 <td width="33%" valign="top">
 
-### 🎓 [professor-ratings](https://github.com/iwang-1/professor-ratings)
-**Predicts a professor's star rating**
+### 🔐 [access-graph](https://github.com/iwang-1/access-graph)
+**Who is allowed to see what**
 
-Learns from what students wrote. Explains about 79% of the variation in ratings.
+Works out who can open which document, the way sharing works in Google Docs, and merges edits made offline without losing them. Tested against a real database.
 
 </td>
 <td width="33%" valign="top">
