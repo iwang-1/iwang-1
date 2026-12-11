@@ -31,7 +31,9 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 **A database on several machines**
 
-Keeps working correctly when machines crash. Tested with 2.9 million simulated operations and no lost or wrong data.
+Keeps working when machines<br>
+crash. Tested on 2.9 million<br>
+simulated actions, nothing lost.
 
 </td>
 <td width="33%" valign="top">
@@ -41,7 +43,9 @@ Keeps working correctly when machines crash. Tested with 2.9 million simulated o
 
 **A power-cut-proof database**
 
-Anything it said was saved is still there after a power cut. Tested at 330 different moments with nothing lost.
+Anything it said was saved is<br>
+still there after a power cut.<br>
+Tested at 330 different moments.
 
 </td>
 <td width="33%" valign="top">
@@ -51,7 +55,9 @@ Anything it said was saved is still there after a power cut. Tested at 330 diffe
 
 **A fast search for similar things**
 
-Finds the closest matches almost instantly. About 98% right, and roughly 33x faster than checking every item.
+Finds the closest matches<br>
+instantly. About 98% right, and<br>
+~33x faster than checking all.
 
 </td>
 </tr>
@@ -63,7 +69,9 @@ Finds the closest matches almost instantly. About 98% right, and roughly 33x fas
 
 **A small AI model for AWS's chip**
 
-A small language model rewritten for AWS's chip. It gave the same answers as the original in all 24 test cases.
+A small language model rewritten<br>
+for AWS's chip. Same answers as<br>
+the original in all 24 tests.
 
 </td>
 <td width="33%" valign="top">
@@ -73,7 +81,9 @@ A small language model rewritten for AWS's chip. It gave the same answers as the
 
 **Can an AI write AWS chip code?**
 
-With AWS's guide in the prompt, an AI wrote working chip code first try in 40 of 42 runs. Without the guide, only&nbsp;5&nbsp;of&nbsp;42.
+With AWS's guide, an AI wrote<br>
+working chip code first try in<br>
+40 of 42 runs. Without: 5 of 42.
 
 </td>
 <td width="33%" valign="top">
@@ -83,7 +93,9 @@ With AWS's guide in the prompt, an AI wrote working chip code first try in 40 of
 
 **A lab for testing AI agents**
 
-Shows what happens when a step fails halfway. Retrying blindly double-booked 12 of 12 times; checking first got 12 of 12.
+When a step fails halfway, blind<br>
+retries double-booked 12 of 12<br>
+times; checking first never did.
 
 </td>
 </tr>
@@ -95,7 +107,9 @@ Shows what happens when a step fails halfway. Retrying blindly double-booked 12 
 
 **A safe place for AI agents**
 
-Each task gets a locked-down container and a pass that only works for it. 109 tests tried to break it and found real bugs.
+Each task gets a locked-down<br>
+container and a pass that only<br>
+works for it. 109 attack tests.
 
 </td>
 <td width="33%" valign="top">
@@ -105,7 +119,9 @@ Each task gets a locked-down container and a pass that only works for it. 109 te
 
 **One front door for AI models**
 
-Switches to a backup provider when one fails and remembers repeat answers. In a test, 112 errors became&nbsp;0.
+Switches to a backup provider<br>
+when one fails and remembers<br>
+repeat answers. Errors: 112 to 0.
 
 </td>
 <td width="33%" valign="top">
@@ -115,7 +131,9 @@ Switches to a backup provider when one fails and remembers repeat answers. In a 
 
 **An AI that never invents numbers**
 
-Every number is checked against the real records. A real AI model (Claude) got all 37 test questions right.
+Every number is checked against<br>
+the real records. A real AI<br>
+model, Claude, got 37 of 37.
 
 </td>
 </tr>
