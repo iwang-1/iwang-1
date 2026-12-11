@@ -16,7 +16,7 @@
 
 ## 👋 About
 
-Hi, I'm Ivan. I'm studying computer science at the University of Maryland, with minors in Data Science and Philosophy, and I'm in the department's honors program, which is built around research with a faculty mentor. I graduate in May 2027, and this past summer I interned at AWS as a software development engineer on the EC2 Networking team. I use my GitHub to try out different CS projects and learn how things work.
+Hi, I'm Ivan. I'm studying computer science at the University of Maryland, with minors in Data Science and Philosophy, in the honors program, which centers on research with a faculty mentor. I graduate in May 2027, and this past summer I interned at AWS on the EC2 Networking team.
 
 Outside of work I like mechanical keyboards, rock climbing, and keeping up with where the tech industry is heading.
 
