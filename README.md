@@ -94,10 +94,10 @@ Each task gets a throwaway container with no internet, a pass that only works fo
 </td>
 <td width="33%" valign="top">
 
-### 🔐 [access-graph](https://github.com/iwang-1/access-graph)
-**Who is allowed to see what**
+### 🚪 [llm-gateway](https://github.com/iwang-1/llm-gateway)
+**One front door for AI models**
 
-Works out who can open which document, the way sharing works in Google Docs, and merges edits made offline without losing them. Tested against a real database.
+Apps talk to one service, which can switch to a backup provider when one fails and remembers repeat answers. In a test with a pretend provider that failed 1 call in 4, the backup turned 112 errors into 0, and remembering answers skipped about 85% of calls to the provider.
 
 </td>
 </tr>
