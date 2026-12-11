@@ -97,7 +97,7 @@ Apps talk to one service, which can switch to a backup provider when one fails a
 ### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
 **An AI that answers money questions without making up numbers**
 
-Every number in an answer is checked against the real records first. In a test with a model rigged to invent numbers, the check blocked all 8 made-up answers. With it turned off, all 8 got through.
+Every number in an answer is checked against the real records first. A real AI model (Claude) answered all 37 test questions correctly and never invented a number. In a separate test with a model rigged to invent numbers, the check blocked all 8 of them.
 
 </td>
 </tr>
