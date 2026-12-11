@@ -4,7 +4,7 @@
 
 Hi, I'm Ivan. I'm studying computer science at the University of Maryland, with minors in Data Science and Philosophy, and I graduate in May 2027. I'm in the department's honors program, which is built around research with a faculty mentor.
 
-I learn best by building things from scratch and testing them until I trust them. This past summer I took that to AWS, where I interned on the EC2 Networking team.
+My GitHub is full of projects I made on my own to test things and learn how they work. I use AI coding tools along the way, and I check the results by running the tests myself. This past summer I interned at AWS on the EC2 Networking team.
 
 ## Outside of work
 
