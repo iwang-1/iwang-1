@@ -101,6 +101,32 @@ Apps talk to one service, which can switch to a backup provider when one fails a
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
+**An AI that answers money questions without making up numbers**
+
+Every number in an answer is checked against the real records first. In a test with a model rigged to invent numbers, the check blocked all 8 made-up answers. With it turned off, all 8 got through.
+
+</td>
+<td width="33%" valign="top">
+
+### 🚦 [rollout-kit](https://github.com/iwang-1/rollout-kit)
+**Tools for releasing software safely**
+
+Sets up AWS-style queues, databases and permissions as code, and rolls out a new version in steps, undoing it if a health check fails. Run on a pretend local AWS, never on real AWS.
+
+</td>
+<td width="33%" valign="top">
+
+### 🌊 [event-lakehouse](https://github.com/iwang-1/event-lakehouse)
+**Cleans up a live stream of events**
+
+Drops repeated events and adds up the rest by minute. In a test with 635 events it dropped 35 repeats, and all 34 one-minute totals matched an independent calculation.
+
+</td>
+</tr>
 </table>
 
 ## 🌍 Open source and research
