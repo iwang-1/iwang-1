@@ -78,10 +78,10 @@ On bugs I planted in a real project, it picked 5 of the 5 tests that failed.
 <tr>
 <td width="33%" valign="top">
 
-### 🔎 [shop-search](https://github.com/iwang-1/shop-search)
-**A search engine for an online store**
+### 🚦 [rollout-kit](https://github.com/iwang-1/rollout-kit)
+**Tools for releasing software safely**
 
-Handles typos. On misspelled searches in my made-up test data, fixing typos took the score from 0.17 to 1.00 out of 1.
+Sets up AWS-style queues, databases and permissions as code, and rolls out a new version in steps, undoing it if a health check fails.
 
 </td>
 <td width="33%" valign="top">
