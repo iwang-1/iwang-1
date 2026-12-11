@@ -22,17 +22,14 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 ## 🚀 What I built
 
-<table width="100%">
+<table>
 <tr>
 <td width="33%" valign="top">
 
 ### 🧭 [parallax-kv](https://github.com/iwang-1/parallax-kv)
 **A database on several machines**
 
-Keeps working correctly when<br>
-machines crash. Tested with 2.9<br>
-million simulated operations and<br>
-no lost or wrong data.
+Keeps working correctly when machines crash. Tested with 2.9 million simulated operations and no lost or wrong data.
 
 </td>
 <td width="33%" valign="top">
@@ -40,10 +37,7 @@ no lost or wrong data.
 ### 💾 [accretion-db](https://github.com/iwang-1/accretion-db)
 **A power-cut-proof database**
 
-Anything it said was saved is<br>
-still there after a power cut.<br>
-Tested at 330 different moments<br>
-with nothing lost.
+Anything it said was saved is still there after a power cut. Tested at 330 different moments with nothing lost.
 
 </td>
 <td width="33%" valign="top">
@@ -51,10 +45,7 @@ with nothing lost.
 ### 🧲 [lodestone](https://github.com/iwang-1/lodestone)
 **A fast search for similar things**
 
-Finds the closest matches<br>
-almost instantly. About 98%<br>
-right, and roughly 33x faster<br>
-than checking every item.
+Finds the closest matches almost instantly. About 98% right, and roughly 33x faster than checking every item.
 
 </td>
 </tr>
@@ -64,10 +55,7 @@ than checking every item.
 ### 🔌 [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
 **A small AI model for AWS's chip**
 
-A small language model rewritten<br>
-for AWS's chip. It gave the same<br>
-answers as the original in all<br>
-24 test cases.
+A small language model rewritten for AWS's chip. It gave the same answers as the original in all 24 test cases.
 
 </td>
 <td width="33%" valign="top">
@@ -75,10 +63,7 @@ answers as the original in all<br>
 ### 🧰 [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
 **Can an AI write AWS chip code?**
 
-With AWS's guide in the prompt,<br>
-an AI wrote working chip code<br>
-first try in 40 of 42 runs.<br>
-Without the guide, only 5 of 42.
+With AWS's guide in the prompt, an AI wrote working chip code first try in 40 of 42 runs. Without the guide, only 5 of 42.
 
 </td>
 <td width="33%" valign="top">
@@ -86,10 +71,7 @@ Without the guide, only 5 of 42.
 ### 🧪 [relaybench](https://github.com/iwang-1/relaybench)
 **A lab for testing AI agents**
 
-Shows what happens when a step<br>
-fails halfway. Retrying blindly<br>
-double-booked 12 of 12 times;<br>
-checking first got 12 of 12.
+Shows what happens when a step fails halfway. Retrying blindly double-booked 12 of 12 times; checking first got 12 of 12.
 
 </td>
 </tr>
@@ -99,10 +81,7 @@ checking first got 12 of 12.
 ### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
 **A safe place for AI agents**
 
-Each task gets a locked-down<br>
-container and a pass that only<br>
-works for it. 109 tests tried<br>
-to break it and found real bugs.
+Each task gets a locked-down container and a pass that only works for it. 109 tests tried to break it and found real bugs.
 
 </td>
 <td width="33%" valign="top">
@@ -110,10 +89,7 @@ to break it and found real bugs.
 ### 🚪 [llm-gateway](https://github.com/iwang-1/llm-gateway)
 **One front door for AI models**
 
-Switches to a backup provider<br>
-when one fails and remembers<br>
-repeat answers. In a test, 112<br>
-errors became 0.
+Switches to a backup provider when one fails and remembers repeat answers. In a test, 112 errors became 0.
 
 </td>
 <td width="33%" valign="top">
@@ -121,15 +97,9 @@ errors became 0.
 ### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
 **An AI that never invents numbers**
 
-Every number is checked against<br>
-the real records. A real AI<br>
-model (Claude) got all 37<br>
-test questions right.
+Every number is checked against the real records. A real AI model (Claude) got all 37 test questions right.
 
 </td>
-</tr>
-<tr>
-<td colspan="3"><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 </tr>
 </table>
 
