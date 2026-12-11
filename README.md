@@ -31,9 +31,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 **A database on several machines**
 
-Keeps working when machines<br>
-crash. Tested on 2.9 million<br>
-simulated actions, nothing lost.
+Keeps working when machines crash. Tested on 2.9 million simulated actions, nothing lost.
 
 </td>
 <td width="33%" valign="top">
@@ -43,9 +41,7 @@ simulated actions, nothing lost.
 
 **A power-cut-proof database**
 
-Anything it said was saved is<br>
-still there after a power cut.<br>
-Tested at 330 different moments.
+Anything it said was saved is still there after a power cut. Tested at 330 different moments.
 
 </td>
 <td width="33%" valign="top">
@@ -55,9 +51,7 @@ Tested at 330 different moments.
 
 **A fast search for similar things**
 
-Finds the closest matches<br>
-instantly. About 98% right, and<br>
-~33x faster than checking all.
+Finds the closest matches instantly. About 98% right, and ~33x faster than checking all.
 
 </td>
 </tr>
@@ -69,9 +63,7 @@ instantly. About 98% right, and<br>
 
 **A small AI model for AWS's chip**
 
-A small language model rewritten<br>
-for AWS's chip. It matches the<br>
-original; 25 of 25 bugs caught.
+A small language model rewritten for AWS's chip. It matches the original; 25 of 25 bugs caught.
 
 </td>
 <td width="33%" valign="top">
@@ -81,9 +73,7 @@ original; 25 of 25 bugs caught.
 
 **Can an AI write AWS chip code?**
 
-With AWS's guide, an AI wrote<br>
-working chip code first try in<br>
-100 of 102 runs; without, 18.
+With AWS's guide, an AI wrote working chip code first try in 100 of 102 runs; without, 18.
 
 </td>
 <td width="33%" valign="top">
@@ -93,9 +83,7 @@ working chip code first try in<br>
 
 **A lab for testing AI agents**
 
-When a step fails halfway, blind<br>
-retries double-booked 12 of 12<br>
-times; checking first never did.
+When a step fails halfway, blind retries double-booked 12 of 12 times; checking first never did.
 
 </td>
 </tr>
@@ -107,9 +95,7 @@ times; checking first never did.
 
 **A safe place for AI agents**
 
-Each task gets a locked-down<br>
-container and a pass that only<br>
-works for it. 147 tests check it.
+Each task gets a locked-down container and a pass that only works for it. 147 tests check it.
 
 </td>
 <td width="33%" valign="top">
@@ -119,9 +105,7 @@ works for it. 147 tests check it.
 
 **One front door for AI models**
 
-Switches to a backup provider<br>
-when one fails and remembers<br>
-repeat answers. Errors 25% to 0%.
+Switches to a backup provider when one fails and remembers repeat answers. Errors 25% to 0%.
 
 </td>
 <td width="33%" valign="top">
@@ -131,9 +115,7 @@ repeat answers. Errors 25% to 0%.
 
 **An AI that checks its numbers**
 
-Every number is checked against<br>
-the real records. Of 109 hard<br>
-questions it got 106 right.
+Every number is checked against the real records. Of 109 hard questions it got 106 right.
 
 </td>
 </tr>
