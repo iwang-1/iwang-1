@@ -103,6 +103,8 @@ Every number is checked against the real records. A real AI model (Claude) got a
 </tr>
 </table>
 
+More on my [repositories page](https://github.com/iwang-1?tab=repositories).
+
 ## 🌍 Open source and research
 
 | Company | Project | What I did | Status |
@@ -111,5 +113,5 @@ Every number is checked against the real records. A real AI model (Claude) got a
 | **NVIDIA** | [cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form. | Merged |
 | **Uber** | [h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | Merged |
 | **UMD Observatory** | [Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Four fixes accepted into a website that archives 50,000+ astronomy records. | 4 merged |
-| **Apple, Spotify, Netflix, Google and more** | [Other projects](https://github.com/pulls?q=is%3Apr+author%3Aiwang-1+is%3Aopen+-user%3Aiwang-1) | Bug fixes sent to open source projects from these companies and others, including Datadog, Meta and Microsoft. | Waiting for review |
+| **Apple, Spotify, Netflix, Google and more** | [Other projects](https://github.com/search?q=author%3Aiwang-1+-user%3Aiwang-1+is%3Apr+is%3Aopen&type=pullrequests) | Bug fixes sent to open source projects from these companies and others, including Datadog, Meta and Microsoft. | Waiting for review |
 | **Research** | [Quantum language research](https://github.com/iwang-1/qnlp-optimizers) | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | Research |
