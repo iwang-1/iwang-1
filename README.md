@@ -1,10 +1,10 @@
-<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. SDE intern at AWS. Computer science at Maryland, graduating May 2027." width="100%"></a>
+<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland, College Park. SDE intern at AWS." width="100%"></a>
 
 ## About
 
 Hi, I'm Ivan. I'm studying computer science at the University of Maryland, with minors in Data Science and Philosophy, and I graduate in May 2027. I'm in the department's honors program, which is built around research with a faculty mentor.
 
-My GitHub is full of projects I made on my own to test things and learn how they work. I use AI coding tools along the way, and I check the results by running the tests myself. This past summer I interned at AWS on the EC2 Networking team.
+My GitHub is full of projects I made on my own to test things and learn how they work. This past summer I interned at AWS on the EC2 Networking team.
 
 ## Outside of work
 
