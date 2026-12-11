@@ -128,6 +128,9 @@ test questions right.
 
 </td>
 </tr>
+<tr>
+<td colspan="3"><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+</tr>
 </table>
 
 ## 🌍 Open source and research
