@@ -22,7 +22,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 ## 🚀 What I built
 
-<table>
+<table width="100%">
 <tr>
 <td width="33%" valign="top">
 
