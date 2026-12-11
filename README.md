@@ -103,21 +103,12 @@ Doesn't run out of memory. Same answers as SQLite, and 2.6x faster once tuned.
 </tr>
 </table>
 
-## 🎮 More projects
-
-| Project | What it is | Result |
-|---|---|---|
-| [**buzzer-ios**](https://github.com/iwang-1/buzzer-ios) | The iPhone buzzer app for local-jeopardy. | Tested against the real game server |
-| [**weather-attendance**](https://github.com/iwang-1/weather-attendance) | Does weather change attendance? | A rain effect looked real, then disappeared once barely-wet days stopped counting as rain |
-| [**batchwindow**](https://github.com/iwang-1/batchwindow) | Groups AI requests into batches so fewer of them miss their deadline. | Late requests dropped from 12 to 4 out of 12 in my small tests |
-| [**leasepost**](https://github.com/iwang-1/leasepost) | A job queue that keeps a slow or paused worker from handing in an out-of-date result. | Checked 256 job runs across 8 workers, including ones I killed on purpose |
-| [**minuteledger**](https://github.com/iwang-1/minuteledger) | Running totals by time window that stay right even when late corrections arrive. | Crashed twice in a row 40 times and still matched a clean run every time |
-
 ## 🌍 Open source and research
 
-| Where | What I did |
-|---|---|
-| ![merged](https://img.shields.io/badge/merged-2F7D5B?style=flat-square) **[Microsoft Edit](https://github.com/microsoft/edit/pull/1009)** | Fixed a bug where certain input made the text editor crash and lose unsaved work. |
-| ![merged](https://img.shields.io/badge/merged-2F7D5B?style=flat-square) **[Uber h3-go](https://github.com/uber/h3-go/pull/183)** | Fixed a rounding error in area measurements near the North Pole. |
-| ![4 merged](https://img.shields.io/badge/merged_×4-2F7D5B?style=flat-square) **[UMD Observatory data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged)** | Four fixes accepted into a website that archives 50,000+ astronomy records from the UMD Observatory. |
-| ![research](https://img.shields.io/badge/research-A6431E?style=flat-square) **[Quantum language research](https://github.com/iwang-1/qnlp-optimizers)** | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. |
+| Project | What I did | Status |
+|---|---|---|
+| **[Microsoft Edit](https://github.com/microsoft/edit/pull/1009)** | Fixed a bug where certain input made the text editor crash and lose unsaved work. | Merged |
+| **[Uber h3-go](https://github.com/uber/h3-go/pull/183)** | Fixed a rounding error in area measurements near the North Pole. | Merged |
+| **[UMD Observatory data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged)** | Four fixes accepted into a website that archives 50,000+ astronomy records from the UMD Observatory. | 4 merged |
+| **[Other open source projects](https://github.com/pulls?q=is%3Apr+author%3Aiwang-1+is%3Aopen+-user%3Aiwang-1)** | Bug fixes sent to projects from companies like Apple, Spotify, Netflix, Datadog, Google and Microsoft. | 20 waiting for review |
+| **[Quantum language research](https://github.com/iwang-1/qnlp-optimizers)** | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | Research |
