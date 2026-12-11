@@ -27,29 +27,29 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <td width="33%" valign="top">
 
 ### 🧭 [parallax-kv](https://github.com/iwang-1/parallax-kv)
-**A database on many machines**
+**A database on several machines**
 
-Keeps working when machines<br>
-crash. Tested with 2.9 million<br>
-simulated operations, with<br>
+Keeps working correctly when<br>
+machines crash. Tested with 2.9<br>
+million simulated operations and<br>
 no lost or wrong data.
 
 </td>
 <td width="33%" valign="top">
 
 ### 💾 [accretion-db](https://github.com/iwang-1/accretion-db)
-**Power-cut-proof database**
+**A power-cut-proof database**
 
-Data it saved is still there<br>
-after a power cut. Tested at<br>
-330 different moments, and<br>
-nothing was lost.
+Anything it said was saved is<br>
+still there after a power cut.<br>
+Tested at 330 different moments<br>
+with nothing lost.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🧲 [lodestone](https://github.com/iwang-1/lodestone)
-**Fast search for similar things**
+**A fast search for similar things**
 
 Finds the closest matches<br>
 almost instantly. About 98%<br>
@@ -62,23 +62,23 @@ than checking every item.
 <td width="33%" valign="top">
 
 ### 🔌 [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
-**A small AI model on AWS's chip**
+**A small AI model for AWS's chip**
 
-A small language model<br>
-rewritten for AWS's chip. Same<br>
-answers as the original in<br>
-all 24 test cases.
+A small language model rewritten<br>
+for AWS's chip. It gave the same<br>
+answers as the original in all<br>
+24 test cases.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🧰 [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
-**Can an AI write chip code?**
+**Can an AI write AWS chip code?**
 
-With AWS's guide, an AI wrote<br>
-working chip code first try<br>
-in 40 of 42 runs. Without it,<br>
-only 5 of 42.
+With AWS's guide in the prompt,<br>
+an AI wrote working chip code<br>
+first try in 40 of 42 runs.<br>
+Without the guide, only 5 of 42.
 
 </td>
 <td width="33%" valign="top">
@@ -97,12 +97,12 @@ checking first got 12 of 12.
 <td width="33%" valign="top">
 
 ### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
-**A safe sandbox for AI agents**
+**A safe place for AI agents**
 
 Each task gets a locked-down<br>
-container and a pass only it<br>
-can use. 109 tests tried to<br>
-break it and found real bugs.
+container and a pass that only<br>
+works for it. 109 tests tried<br>
+to break it and found real bugs.
 
 </td>
 <td width="33%" valign="top">
@@ -119,7 +119,7 @@ errors became 0.
 <td width="33%" valign="top">
 
 ### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
-**An AI that checks its numbers**
+**An AI that never invents numbers**
 
 Every number is checked against<br>
 the real records. A real AI<br>
