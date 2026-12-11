@@ -78,10 +78,10 @@ On bugs I planted in a real project, it picked 5 of the 5 tests that failed.
 <tr>
 <td width="33%" valign="top">
 
-### 🎮 [local-jeopardy](https://github.com/iwang-1/local-jeopardy)
-**A trivia game for friends**
+### 🔎 [shop-search](https://github.com/iwang-1/shop-search)
+**A search engine for an online store**
 
-Write your own clues, show the board on a big screen, and buzz in from your phone.
+Handles typos. On misspelled searches in my made-up test data, fixing typos took the score from 0.17 to 1.00 out of 1.
 
 </td>
 <td width="33%" valign="top">
