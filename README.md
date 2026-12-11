@@ -3,13 +3,13 @@
 <a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland. Trying out different CS projects on GitHub. Software Development Engineer Intern at AWS." width="100%"></a>
 
 <p>
-  <img alt="AWS SDE Intern, Summer 2026" src="https://img.shields.io/badge/AWS-SDE_Intern_·_Summer_2026-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white">
-  <img alt="UMD Computer Science Honors" src="https://img.shields.io/badge/UMD-Computer_Science_Honors-1C1B18?style=for-the-badge">
+  <img alt="AWS SDE Intern, Summer 2026" src="https://img.shields.io/badge/AWS-SDE_Intern_·_Summer_2026-E0902A?labelColor=1B2750&style=for-the-badge&logo=amazonwebservices&logoColor=white">
+  <img alt="UMD Computer Science Honors" src="https://img.shields.io/badge/UMD-Computer_Science_Honors-3D6FE0?labelColor=1B2750&style=for-the-badge">
 </p>
 <p>
-  <a href="https://iwang-1.github.io/"><img alt="Portfolio: iwang-1.github.io" src="https://img.shields.io/badge/Portfolio-iwang--1.github.io-A6431E?style=for-the-badge&logo=githubpages&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/ivanwang1"><img alt="LinkedIn: ivanwang1" src="https://img.shields.io/badge/LinkedIn-ivanwang1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:ivanwang8989@gmail.com"><img alt="Email: ivanwang8989@gmail.com" src="https://img.shields.io/badge/Email-ivanwang8989@gmail.com-64625E?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="https://iwang-1.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-iwang--1.github.io-3D6FE0?labelColor=1B2750&style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ivanwang1"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ivanwang1-6B5BD6?labelColor=1B2750&style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:ivanwang8989@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-17859A?labelColor=1B2750&style=for-the-badge&logo=maildotru&logoColor=white"></a>
 </p>
 
 </div>
@@ -33,7 +33,10 @@ It stays correct even when some of the machines crash or lose their connection.
 
 > I tested it with **2.9 million simulated operations** while machines crashed, messages got lost and the network split in two: no data errors. Grouping writes together took it from **102 to 1,408 writes per second**.
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Go](https://img.shields.io/badge/Go-3D6FE0?style=flat-square)
+![Raft](https://img.shields.io/badge/Raft-6B5BD6?style=flat-square)
+![Fault injection](https://img.shields.io/badge/Fault_injection-6B5BD6?style=flat-square)
+![Distributed systems](https://img.shields.io/badge/Distributed_systems-17859A?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -45,7 +48,10 @@ Anything it has confirmed as saved is still there after the power goes out mid-w
 
 > I simulated power loss at **330 different moments** (2,640 runs) and no confirmed data was lost. I also compared it with a popular database, `sled`, which wins every matched comparison on my machine. I published that too.
 
-![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-3D6FE0?style=flat-square)
+![LSM tree](https://img.shields.io/badge/LSM_tree-6B5BD6?style=flat-square)
+![Crash testing](https://img.shields.io/badge/Crash_testing-6B5BD6?style=flat-square)
+![Storage](https://img.shields.io/badge/Storage-17859A?style=flat-square)
 
 </td>
 </tr>
@@ -59,7 +65,10 @@ Given an item, it finds the closest matches among tens of thousands, fast, and c
 
 > On 50,000 items it found the right answers **97.6% of the time at about 31,800 searches per second** on one CPU core, roughly **33x** faster than checking everything. (The exact check used 48 cores and the fast search used 1, so it isn't a core-for-core comparison.)
 
-![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-3D6FE0?style=flat-square)
+![SIMD](https://img.shields.io/badge/SIMD-6B5BD6?style=flat-square)
+![HNSW](https://img.shields.io/badge/HNSW-6B5BD6?style=flat-square)
+![Vector search](https://img.shields.io/badge/Vector_search-17859A?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -71,7 +80,10 @@ I rewrote a small language model in the programming language for Trainium, AWS's
 
 > It produced the **same output as the original in 24 of 24 test cases**. Adding a memory cache cut the arithmetic about **20x** (counted, not timed on a real chip).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
+![NKI](https://img.shields.io/badge/NKI-6B5BD6?style=flat-square)
+![Simulator](https://img.shields.io/badge/Simulator-6B5BD6?style=flat-square)
+![AWS Trainium](https://img.shields.io/badge/AWS_Trainium-17859A?style=flat-square)
 
 </td>
 </tr>
@@ -85,7 +97,9 @@ It shows what happens when something goes wrong halfway through, like a booking 
 
 > An agent that just retried **double-booked in 12 of 12** runs. One that checked first got it right **12 of 12**, and all 72 runs replay exactly.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
+![Deterministic replay](https://img.shields.io/badge/Deterministic_replay-6B5BD6?style=flat-square)
+![AI agents](https://img.shields.io/badge/AI_agents-17859A?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -97,7 +111,9 @@ It follows what each file depends on, so after a code change you only re-run the
 
 > On faults I injected into a real project, it picked **5 of the 5** tests that really failed.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
+![AST](https://img.shields.io/badge/AST-6B5BD6?style=flat-square)
+![Test selection](https://img.shields.io/badge/Test_selection-17859A?style=flat-square)
 
 </td>
 </tr>
