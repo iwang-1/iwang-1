@@ -24,90 +24,111 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🧭 [parallax-kv](https://github.com/iwang-1/parallax-kv)
 **A database that runs on several machines**
 
-It keeps working correctly even when some of the machines crash.
-
-> I tested it with 2.9 million simulated operations while machines crashed and the network failed, and found no lost or wrong data. Grouping writes together made it about 14x faster.
+Stays correct when machines crash. 2.9 million simulated operations, no lost or wrong data.
 
 ![Go](https://img.shields.io/badge/Go-3D6FE0?style=flat-square)
 ![Databases](https://img.shields.io/badge/Databases-6B5BD6?style=flat-square)
 ![Testing](https://img.shields.io/badge/Testing-6B5BD6?style=flat-square)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 💾 [accretion-db](https://github.com/iwang-1/accretion-db)
 **A database that survives power cuts**
 
-Anything it said was saved is still there after the power goes out.
-
-> I simulated power loss at 330 different moments and no saved data was lost. I also compared it with a well-known database and published the results, including where mine comes up short.
+Simulated power loss at 330 different moments. No saved data was lost.
 
 ![Rust](https://img.shields.io/badge/Rust-3D6FE0?style=flat-square)
 ![Databases](https://img.shields.io/badge/Databases-6B5BD6?style=flat-square)
 ![Testing](https://img.shields.io/badge/Testing-6B5BD6?style=flat-square)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🧲 [lodestone](https://github.com/iwang-1/lodestone)
-**A fast search for finding similar things**
+**A fast search for similar things**
 
-Given an item, it finds the closest matches among thousands almost instantly, and checks its own accuracy.
-
-> On 50,000 items it found the right answers about 98% of the time, roughly 33x faster than checking every item one by one (and the slow check had far more computing power).
+Right answers about 98% of the time, roughly 33x faster than checking every item.
 
 ![Rust](https://img.shields.io/badge/Rust-3D6FE0?style=flat-square)
 ![Search](https://img.shields.io/badge/Search-6B5BD6?style=flat-square)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="33%" valign="top">
 
 ### 🔌 [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
 **A small AI model for AWS's AI chip**
 
-I rewrote a small AI language model in the language AWS uses for its Trainium chip, and ran it in AWS's simulator of that chip.
-
-> It gave the same answers as the original in all 24 test cases. A memory trick cut the amount of math by about 20x (counted, not timed on a real chip).
+Same answers as the original in all 24 test cases, run in AWS's chip simulator.
 
 ![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
 ![AI](https://img.shields.io/badge/AI-6B5BD6?style=flat-square)
 ![AWS](https://img.shields.io/badge/AWS-6B5BD6?style=flat-square)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🧪 [relaybench](https://github.com/iwang-1/relaybench)
-**A lab for testing AI agents that take actions**
+**A lab for testing AI agents**
 
-It shows what happens when something goes wrong halfway through, like a booking confirmation getting lost.
-
-> An agent that just retried double-booked in 12 of 12 runs. One that checked first got it right 12 of 12, and all 72 runs replay exactly.
+Retrying blindly double-booked in 12 of 12 runs. Checking first got it right 12 of 12.
 
 ![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
 ![AI](https://img.shields.io/badge/AI-6B5BD6?style=flat-square)
 ![Testing](https://img.shields.io/badge/Testing-6B5BD6?style=flat-square)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🧵 [testtrail](https://github.com/iwang-1/testtrail)
-**Picks which tests to re-run after a change**
+**Picks which tests to re-run**
 
-It follows what each file depends on, so after a code change you only re-run the tests that could be affected.
-
-> On bugs I planted in a real project, it picked 5 of the 5 tests that really failed.
+On bugs I planted in a real project, it picked 5 of the 5 tests that failed.
 
 ![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
 ![Testing](https://img.shields.io/badge/Testing-6B5BD6?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### 🎮 [local-jeopardy](https://github.com/iwang-1/local-jeopardy)
+**A trivia game for friends**
+
+Write your own clues, show the board on a big screen, and buzz in from your phone.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3D6FE0?style=flat-square)
+![Games](https://img.shields.io/badge/Games-6B5BD6?style=flat-square)
+
+</td>
+<td width="33%" valign="top">
+
+### 🎓 [professor-ratings](https://github.com/iwang-1/professor-ratings)
+**Predicts a professor's star rating**
+
+Learns from what students wrote. Explains about 79% of the variation in ratings.
+
+![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
+![Data](https://img.shields.io/badge/Data-6B5BD6?style=flat-square)
+
+</td>
+<td width="33%" valign="top">
+
+### 🔀 [spillway-join](https://github.com/iwang-1/spillway-join)
+**Combines two huge tables**
+
+Doesn't run out of memory. Same answers as SQLite, and 2.6x faster once tuned.
+
+![Rust](https://img.shields.io/badge/Rust-3D6FE0?style=flat-square)
+![Data](https://img.shields.io/badge/Data-6B5BD6?style=flat-square)
 
 </td>
 </tr>
@@ -117,11 +138,8 @@ It follows what each file depends on, so after a code change you only re-run the
 
 | Project | What it is | Result |
 |---|---|---|
-| [**local-jeopardy**](https://github.com/iwang-1/local-jeopardy) · TypeScript | A trivia game for friends: write your own clues, put the board on a big screen, and buzz in from your phone. | Everyone plays on the same Wi-Fi and joins with a QR code |
 | [**buzzer-ios**](https://github.com/iwang-1/buzzer-ios) · Swift | The iPhone buzzer app for local-jeopardy. | Tested against the real game server |
-| [**professor-ratings**](https://github.com/iwang-1/professor-ratings) · Python | Predicts a professor's star rating from what students wrote about them. | Explains about 79% of the variation in ratings on held-out data |
 | [**weather-attendance**](https://github.com/iwang-1/weather-attendance) · Python | Does weather change attendance? | A rain effect looked real, then disappeared once barely-wet days stopped counting as rain |
-| [**spillway-join**](https://github.com/iwang-1/spillway-join) · Rust | Combines two huge tables without running out of memory. | Gives the same answers as SQLite, and 2.6x faster once I tuned it |
 | [**batchwindow**](https://github.com/iwang-1/batchwindow) · Python | Groups AI requests into batches so fewer of them miss their deadline. | Late requests dropped from 12 to 4 out of 12 in my small tests |
 | [**leasepost**](https://github.com/iwang-1/leasepost) · Python | A job queue that keeps a slow or paused worker from handing in an out-of-date result. | Checked 256 job runs across 8 workers, including ones I killed on purpose |
 | [**minuteledger**](https://github.com/iwang-1/minuteledger) · Python | Running totals by time window that stay right even when late corrections arrive. | Crashed twice in a row 40 times and still matched a clean run every time |
