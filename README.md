@@ -70,8 +70,8 @@ instantly. About 98% right, and<br>
 **A small AI model for AWS's chip**
 
 A small language model rewritten<br>
-for AWS's chip. Same answers as<br>
-the original in all 24 tests.
+for AWS's chip. It matches the<br>
+original; 25 of 25 bugs caught.
 
 </td>
 <td width="33%" valign="top">
@@ -83,7 +83,7 @@ the original in all 24 tests.
 
 With AWS's guide, an AI wrote<br>
 working chip code first try in<br>
-40 of 42 runs. Without: 5 of 42.
+100 of 102 runs; without, 18.
 
 </td>
 <td width="33%" valign="top">
@@ -109,7 +109,7 @@ times; checking first never did.
 
 Each task gets a locked-down<br>
 container and a pass that only<br>
-works for it. 109 attack tests.
+works for it. 147 tests check it.
 
 </td>
 <td width="33%" valign="top">
@@ -121,7 +121,7 @@ works for it. 109 attack tests.
 
 Switches to a backup provider<br>
 when one fails and remembers<br>
-repeat answers. Errors: 112 to 0.
+repeat answers. Errors 25% to 0%.
 
 </td>
 <td width="33%" valign="top">
@@ -129,11 +129,11 @@ repeat answers. Errors: 112 to 0.
 ### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
 <img src="assets/cards/ledger-agent.svg" width="100%" alt="An answer is checked against the real records before it is accepted">
 
-**An AI that never invents numbers**
+**An AI that checks its numbers**
 
 Every number is checked against<br>
-the real records. A real AI<br>
-model, Claude, got 37 of 37.
+the real records. Of 109 hard<br>
+questions it got 94 right.
 
 </td>
 </tr>
