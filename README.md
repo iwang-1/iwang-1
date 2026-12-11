@@ -3,13 +3,13 @@
 <a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland. Trying out different CS projects on GitHub. Software Development Engineer Intern at AWS." width="100%"></a>
 
 <p>
-  <img alt="AWS SDE Intern, Summer 2026" src="https://img.shields.io/badge/AWS-SDE_Intern_·_Summer_2026-E0902A?labelColor=1B2750&style=for-the-badge&logo=amazonwebservices&logoColor=white">
+  <img alt="AWS SDE Intern, Summer 2026" src="https://img.shields.io/badge/AWS-SDE_Intern_·_Summer_2026-6B5BD6?labelColor=1B2750&style=for-the-badge&logo=amazonwebservices&logoColor=white">
   <img alt="UMD Computer Science Honors" src="https://img.shields.io/badge/UMD-Computer_Science_Honors-3D6FE0?labelColor=1B2750&style=for-the-badge">
 </p>
 <p>
   <a href="https://iwang-1.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-iwang--1.github.io-3D6FE0?labelColor=1B2750&style=for-the-badge&logo=githubpages&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/ivanwang1"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ivanwang1-6B5BD6?labelColor=1B2750&style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:ivanwang8989@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-17859A?labelColor=1B2750&style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="mailto:ivanwang8989@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ivanwang8989@gmail.com-17859A?labelColor=1B2750&style=for-the-badge&logo=maildotru&logoColor=white"></a>
 </p>
 
 </div>
