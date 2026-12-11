@@ -27,25 +27,34 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <td width="33%" valign="top">
 
 ### 🧭 [parallax-kv](https://github.com/iwang-1/parallax-kv)
-**A database that runs on several machines**
+**A database on many machines**
 
-Keeps working correctly when machines crash. Tested with 2.9 million simulated operations and no lost or wrong data.
+Keeps working when machines<br>
+crash. Tested with 2.9 million<br>
+simulated operations, with<br>
+no lost or wrong data.
 
 </td>
 <td width="33%" valign="top">
 
 ### 💾 [accretion-db](https://github.com/iwang-1/accretion-db)
-**A database that survives power cuts**
+**Power-cut-proof database**
 
-Anything it said was saved is still there after a power cut. Tested at 330 different moments with nothing lost.
+Data it saved is still there<br>
+after a power cut. Tested at<br>
+330 different moments, and<br>
+nothing was lost.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🧲 [lodestone](https://github.com/iwang-1/lodestone)
-**A fast search for similar things**
+**Fast search for similar things**
 
-Finds the closest matches almost instantly. About 98% right, and roughly 33x faster than checking every item.
+Finds the closest matches<br>
+almost instantly. About 98%<br>
+right, and roughly 33x faster<br>
+than checking every item.
 
 </td>
 </tr>
@@ -53,17 +62,23 @@ Finds the closest matches almost instantly. About 98% right, and roughly 33x fas
 <td width="33%" valign="top">
 
 ### 🔌 [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
-**A small AI model for AWS's AI chip**
+**A small AI model on AWS's chip**
 
-A small language model rewritten for AWS's chip. It gave the same answers as the original in all 24 test cases.
+A small language model<br>
+rewritten for AWS's chip. Same<br>
+answers as the original in<br>
+all 24 test cases.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🧰 [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
-**Can an AI write code for AWS's AI chip?**
+**Can an AI write chip code?**
 
-With AWS's guide in the prompt, an AI wrote working chip code on the first try in 40 of 42 runs. Without the guide, only 5 of 42.
+With AWS's guide, an AI wrote<br>
+working chip code first try<br>
+in 40 of 42 runs. Without it,<br>
+only 5 of 42.
 
 </td>
 <td width="33%" valign="top">
@@ -71,7 +86,10 @@ With AWS's guide in the prompt, an AI wrote working chip code on the first try i
 ### 🧪 [relaybench](https://github.com/iwang-1/relaybench)
 **A lab for testing AI agents**
 
-Shows what happens when a step fails halfway. Retrying blindly double-booked 12 of 12 times; checking first got it right 12 of 12.
+Shows what happens when a step<br>
+fails halfway. Retrying blindly<br>
+double-booked 12 of 12 times;<br>
+checking first got 12 of 12.
 
 </td>
 </tr>
@@ -79,9 +97,12 @@ Shows what happens when a step fails halfway. Retrying blindly double-booked 12 
 <td width="33%" valign="top">
 
 ### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
-**A safe place for AI agents to run code**
+**A safe sandbox for AI agents**
 
-Each task gets a locked-down container and a pass that only works for it. 109 tests tried to break it and found real bugs, now fixed.
+Each task gets a locked-down<br>
+container and a pass only it<br>
+can use. 109 tests tried to<br>
+break it and found real bugs.
 
 </td>
 <td width="33%" valign="top">
@@ -89,15 +110,21 @@ Each task gets a locked-down container and a pass that only works for it. 109 te
 ### 🚪 [llm-gateway](https://github.com/iwang-1/llm-gateway)
 **One front door for AI models**
 
-Switches to a backup provider when one fails and remembers repeat answers. In a test, 112 errors became 0 and 85% of calls were skipped.
+Switches to a backup provider<br>
+when one fails and remembers<br>
+repeat answers. In a test, 112<br>
+errors became 0.
 
 </td>
 <td width="33%" valign="top">
 
 ### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
-**An AI that never makes up numbers**
+**An AI that checks its numbers**
 
-Every number is checked against the real records. A real AI model (Claude) got all 37 test questions right.
+Every number is checked against<br>
+the real records. A real AI<br>
+model (Claude) got all 37<br>
+test questions right.
 
 </td>
 </tr>
@@ -105,11 +132,11 @@ Every number is checked against the real records. A real AI model (Claude) got a
 
 ## 🌍 Open source and research
 
-| Project | What I did | Status |
-|---|---|---|
-| **[Microsoft Edit](https://github.com/microsoft/edit/pull/1009)** | Fixed a bug where certain input made the text editor crash and lose unsaved work. | Merged |
-| **[NVIDIA cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923)** | Made quantum register objects print in a readable form. | Merged |
-| **[Uber h3-go](https://github.com/uber/h3-go/pull/183)** | Fixed a rounding error in area measurements near the North Pole. | Merged |
-| **[UMD Observatory data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged)** | Four fixes accepted into a website that archives 50,000+ astronomy records from the UMD Observatory. | 4 merged |
-| **[Other open source projects](https://github.com/pulls?q=is%3Apr+author%3Aiwang-1+is%3Aopen+-user%3Aiwang-1)** | Bug fixes sent to projects from companies like Apple, Spotify, Netflix, Datadog, Google and Microsoft. | 20 waiting for review |
-| **[Quantum language research](https://github.com/iwang-1/qnlp-optimizers)** | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | Research |
+| Company | Project | What I did | Status |
+|---|---|---|---|
+| **Microsoft** | [Edit](https://github.com/microsoft/edit/pull/1009) | Fixed a bug where certain input made the text editor crash and lose unsaved work. | Merged |
+| **NVIDIA** | [cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form. | Merged |
+| **Uber** | [h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | Merged |
+| **UMD Observatory** | [Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Four fixes accepted into a website that archives 50,000+ astronomy records. | 4 merged |
+| **Apple, Spotify, Netflix, Datadog, Google, Meta, Microsoft** | [Other projects](https://github.com/pulls?q=is%3Apr+author%3Aiwang-1+is%3Aopen+-user%3Aiwang-1) | Bug fixes sent to open source projects from these companies. | Waiting for review |
+| **Research** | [Quantum language research](https://github.com/iwang-1/qnlp-optimizers) | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | Research |
