@@ -7,7 +7,7 @@
   <img alt="UMD Computer Science Honors" src="https://img.shields.io/badge/UMD-Computer_Science_Honors-3D6FE0?labelColor=1B2750&style=for-the-badge">
 </p>
 <p>
-  <a href="https://iwang-1.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-iwang--1.github.io-3D6FE0?labelColor=1B2750&style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://iwang-1.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-iwang--1.github.io-3D6FE0?labelColor=1B2750&style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/ivanwang1"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ivanwang1-6B5BD6?labelColor=1B2750&style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ivanwang8989@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ivanwang8989@gmail.com-17859A?labelColor=1B2750&style=for-the-badge&logo=maildotru&logoColor=white"></a>
 </p>
@@ -27,16 +27,15 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <td width="50%" valign="top">
 
 ### 🧭 [parallax-kv](https://github.com/iwang-1/parallax-kv)
-**A database spread across several machines**
+**A database that runs on several machines**
 
-It stays correct even when some of the machines crash or lose their connection.
+It keeps working correctly even when some of the machines crash.
 
-> I tested it with **2.9 million simulated operations** while machines crashed, messages got lost and the network split in two: no data errors. Grouping writes together took it from **102 to 1,408 writes per second**.
+> I tested it with 2.9 million simulated operations while machines crashed and the network failed, and found no lost or wrong data. Grouping writes together made it about 14x faster.
 
 ![Go](https://img.shields.io/badge/Go-3D6FE0?style=flat-square)
-![Raft](https://img.shields.io/badge/Raft-6B5BD6?style=flat-square)
-![Fault injection](https://img.shields.io/badge/Fault_injection-6B5BD6?style=flat-square)
-![Distributed systems](https://img.shields.io/badge/Distributed_systems-17859A?style=flat-square)
+![Databases](https://img.shields.io/badge/Databases-6B5BD6?style=flat-square)
+![Testing](https://img.shields.io/badge/Testing-6B5BD6?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -44,14 +43,13 @@ It stays correct even when some of the machines crash or lose their connection.
 ### 💾 [accretion-db](https://github.com/iwang-1/accretion-db)
 **A database that survives power cuts**
 
-Anything it has confirmed as saved is still there after the power goes out mid-write.
+Anything it said was saved is still there after the power goes out.
 
-> I simulated power loss at **330 different moments** (2,640 runs) and no confirmed data was lost. I also compared it with a popular database, `sled`, which wins every matched comparison on my machine. I published that too.
+> I simulated power loss at 330 different moments and no saved data was lost. I also compared it with a well-known database and published the results, including where mine comes up short.
 
 ![Rust](https://img.shields.io/badge/Rust-3D6FE0?style=flat-square)
-![LSM tree](https://img.shields.io/badge/LSM_tree-6B5BD6?style=flat-square)
-![Crash testing](https://img.shields.io/badge/Crash_testing-6B5BD6?style=flat-square)
-![Storage](https://img.shields.io/badge/Storage-17859A?style=flat-square)
+![Databases](https://img.shields.io/badge/Databases-6B5BD6?style=flat-square)
+![Testing](https://img.shields.io/badge/Testing-6B5BD6?style=flat-square)
 
 </td>
 </tr>
@@ -59,31 +57,28 @@ Anything it has confirmed as saved is still there after the power goes out mid-w
 <td width="50%" valign="top">
 
 ### 🧲 [lodestone](https://github.com/iwang-1/lodestone)
-**A search engine for finding similar things**
+**A fast search for finding similar things**
 
-Given an item, it finds the closest matches among tens of thousands, fast, and checks its own accuracy against a slow exact search.
+Given an item, it finds the closest matches among thousands almost instantly, and checks its own accuracy.
 
-> On 50,000 items it found the right answers **97.6% of the time at about 31,800 searches per second** on one CPU core, roughly **33x** faster than checking everything. (The exact check used 48 cores and the fast search used 1, so it isn't a core-for-core comparison.)
+> On 50,000 items it found the right answers about 98% of the time, roughly 33x faster than checking every item one by one (and the slow check had far more computing power).
 
 ![Rust](https://img.shields.io/badge/Rust-3D6FE0?style=flat-square)
-![SIMD](https://img.shields.io/badge/SIMD-6B5BD6?style=flat-square)
-![HNSW](https://img.shields.io/badge/HNSW-6B5BD6?style=flat-square)
-![Vector search](https://img.shields.io/badge/Vector_search-17859A?style=flat-square)
+![Search](https://img.shields.io/badge/Search-6B5BD6?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔌 [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
-**A small language model for AWS's Trainium chip**
+**A small AI model for AWS's AI chip**
 
-I rewrote a small language model in the programming language for Trainium, AWS's AI chip, and ran it in AWS's chip simulator.
+I rewrote a small AI language model in the language AWS uses for its Trainium chip, and ran it in AWS's simulator of that chip.
 
-> It produced the **same output as the original in 24 of 24 test cases**. Adding a memory cache cut the arithmetic about **20x** (counted, not timed on a real chip).
+> It gave the same answers as the original in all 24 test cases. A memory trick cut the amount of math by about 20x (counted, not timed on a real chip).
 
 ![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
-![NKI](https://img.shields.io/badge/NKI-6B5BD6?style=flat-square)
-![Simulator](https://img.shields.io/badge/Simulator-6B5BD6?style=flat-square)
-![AWS Trainium](https://img.shields.io/badge/AWS_Trainium-17859A?style=flat-square)
+![AI](https://img.shields.io/badge/AI-6B5BD6?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-6B5BD6?style=flat-square)
 
 </td>
 </tr>
@@ -95,11 +90,11 @@ I rewrote a small language model in the programming language for Trainium, AWS's
 
 It shows what happens when something goes wrong halfway through, like a booking confirmation getting lost.
 
-> An agent that just retried **double-booked in 12 of 12** runs. One that checked first got it right **12 of 12**, and all 72 runs replay exactly.
+> An agent that just retried double-booked in 12 of 12 runs. One that checked first got it right 12 of 12, and all 72 runs replay exactly.
 
 ![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
-![Deterministic replay](https://img.shields.io/badge/Deterministic_replay-6B5BD6?style=flat-square)
-![AI agents](https://img.shields.io/badge/AI_agents-17859A?style=flat-square)
+![AI](https://img.shields.io/badge/AI-6B5BD6?style=flat-square)
+![Testing](https://img.shields.io/badge/Testing-6B5BD6?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -109,11 +104,10 @@ It shows what happens when something goes wrong halfway through, like a booking 
 
 It follows what each file depends on, so after a code change you only re-run the tests that could be affected.
 
-> On faults I injected into a real project, it picked **5 of the 5** tests that really failed.
+> On bugs I planted in a real project, it picked 5 of the 5 tests that really failed.
 
 ![Python](https://img.shields.io/badge/Python-3D6FE0?style=flat-square)
-![AST](https://img.shields.io/badge/AST-6B5BD6?style=flat-square)
-![Test selection](https://img.shields.io/badge/Test_selection-17859A?style=flat-square)
+![Testing](https://img.shields.io/badge/Testing-6B5BD6?style=flat-square)
 
 </td>
 </tr>
