@@ -133,7 +133,7 @@ repeat answers. Errors 25% to 0%.
 
 Every number is checked against<br>
 the real records. Of 109 hard<br>
-questions it got 94 right.
+questions it got 106 right.
 
 </td>
 </tr>
