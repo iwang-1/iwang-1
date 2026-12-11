@@ -1,4 +1,4 @@
-<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland, College Park. SDE intern at AWS." width="100%"></a>
+<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland. My GitHub is a playground for different concepts. SDE intern at AWS." width="100%"></a>
 
 ## About
 
