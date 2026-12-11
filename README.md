@@ -81,7 +81,7 @@ Shows what happens when a step fails halfway. Retrying blindly double-booked 12 
 ### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
 **A safe place for AI agents to run code**
 
-Each task gets a locked-down container and a pass that only works for it. 109 tests tried to break it and found 8 real bugs.
+Each task gets a locked-down container and a pass that only works for it. 109 tests tried to break it and found real bugs, now fixed.
 
 </td>
 <td width="33%" valign="top">
@@ -108,6 +108,7 @@ Every number is checked against the real records. A real AI model (Claude) got a
 | Project | What I did | Status |
 |---|---|---|
 | **[Microsoft Edit](https://github.com/microsoft/edit/pull/1009)** | Fixed a bug where certain input made the text editor crash and lose unsaved work. | Merged |
+| **[NVIDIA cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923)** | Made quantum register objects print in a readable form. | Merged |
 | **[Uber h3-go](https://github.com/uber/h3-go/pull/183)** | Fixed a rounding error in area measurements near the North Pole. | Merged |
 | **[UMD Observatory data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged)** | Four fixes accepted into a website that archives 50,000+ astronomy records from the UMD Observatory. | 4 merged |
 | **[Other open source projects](https://github.com/pulls?q=is%3Apr+author%3Aiwang-1+is%3Aopen+-user%3Aiwang-1)** | Bug fixes sent to projects from companies like Apple, Spotify, Netflix, Datadog, Google and Microsoft. | 20 waiting for review |
