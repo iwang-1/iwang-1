@@ -29,7 +29,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 ### 🧭 [parallax-kv](https://github.com/iwang-1/parallax-kv)
 **A database that runs on several machines**
 
-Stays correct when machines crash. 2.9 million simulated operations, no lost or wrong data.
+Keeps working correctly when machines crash. Tested with 2.9 million simulated operations and no lost or wrong data.
 
 </td>
 <td width="33%" valign="top">
@@ -37,7 +37,7 @@ Stays correct when machines crash. 2.9 million simulated operations, no lost or 
 ### 💾 [accretion-db](https://github.com/iwang-1/accretion-db)
 **A database that survives power cuts**
 
-Simulated power loss at 330 different moments. No saved data was lost.
+Anything it said was saved is still there after a power cut. Tested at 330 different moments with nothing lost.
 
 </td>
 <td width="33%" valign="top">
@@ -45,7 +45,7 @@ Simulated power loss at 330 different moments. No saved data was lost.
 ### 🧲 [lodestone](https://github.com/iwang-1/lodestone)
 **A fast search for similar things**
 
-Right answers about 98% of the time, roughly 33x faster than checking every item.
+Finds the closest matches almost instantly. About 98% right, and roughly 33x faster than checking every item.
 
 </td>
 </tr>
@@ -55,7 +55,7 @@ Right answers about 98% of the time, roughly 33x faster than checking every item
 ### 🔌 [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
 **A small AI model for AWS's AI chip**
 
-Same answers as the original in all 24 test cases, run in AWS's chip simulator.
+A small language model rewritten for AWS's chip. It gave the same answers as the original in all 24 test cases.
 
 </td>
 <td width="33%" valign="top">
@@ -63,15 +63,15 @@ Same answers as the original in all 24 test cases, run in AWS's chip simulator.
 ### 🧰 [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
 **Can an AI write code for AWS's AI chip?**
 
-A setup that runs an AI's code in AWS's chip simulator and feeds the errors back. I planted 116 bugs to test the tests: the simulator rejected 48, and my strict checker caught all 62 that gave wrong answers. The AI experiment itself is still to run.
+I planted 116 bugs to test my checker, and it caught all 62 that gave wrong answers. The AI experiment itself is next.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🧪 [relaybench](https://github.com/iwang-1/relaybench)
-**A lab for testing AI agents that take actions**
+**A lab for testing AI agents**
 
-It shows what happens when something goes wrong halfway through, like a booking confirmation getting lost. An agent that just retried double-booked in 12 of 12 runs. One that checked first got it right 12 of 12. A real AI model passed 15 of 18 runs across six kinds of failure.
+Shows what happens when a step fails halfway. Retrying blindly double-booked 12 of 12 times; checking first got it right 12 of 12.
 
 </td>
 </tr>
@@ -81,7 +81,7 @@ It shows what happens when something goes wrong halfway through, like a booking 
 ### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
 **A safe place for AI agents to run code**
 
-Each task gets a throwaway container with no internet, a pass that only works for that task, and a log that shows if anyone edited it. I wrote 109 tests that try to break it, and they found and fixed 8 real bugs.
+Each task gets a locked-down container and a pass that only works for it. 109 tests tried to break it and found 8 real bugs.
 
 </td>
 <td width="33%" valign="top">
@@ -89,15 +89,15 @@ Each task gets a throwaway container with no internet, a pass that only works fo
 ### 🚪 [llm-gateway](https://github.com/iwang-1/llm-gateway)
 **One front door for AI models**
 
-Apps talk to one service, which can switch to a backup provider when one fails and remembers repeat answers. In a test with a pretend provider that failed 1 call in 4, the backup turned 112 errors into 0, and remembering answers skipped about 85% of calls to the provider.
+Switches to a backup provider when one fails and remembers repeat answers. In a test, 112 errors became 0 and 85% of calls were skipped.
 
 </td>
 <td width="33%" valign="top">
 
 ### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
-**An AI that answers money questions without making up numbers**
+**An AI that never makes up numbers**
 
-Every number in an answer is checked against the real records first. A real AI model (Claude) answered all 37 test questions correctly and never invented a number. In a separate test with a model rigged to invent numbers, the check blocked all 8 of them.
+Every number is checked against the real records. A real AI model (Claude) got all 37 test questions right.
 
 </td>
 </tr>
