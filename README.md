@@ -63,7 +63,7 @@ A small language model rewritten for AWS's chip. It gave the same answers as the
 ### 🧰 [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
 **Can an AI write AWS chip code?**
 
-With AWS's guide in the prompt, an AI wrote working chip code first try in 40 of 42 runs. Without the guide, only 5 of 42.
+With AWS's guide in the prompt, an AI wrote working chip code first try in 40 of 42 runs. Without the guide, only&nbsp;5&nbsp;of&nbsp;42.
 
 </td>
 <td width="33%" valign="top">
@@ -89,7 +89,7 @@ Each task gets a locked-down container and a pass that only works for it. 109 te
 ### 🚪 [llm-gateway](https://github.com/iwang-1/llm-gateway)
 **One front door for AI models**
 
-Switches to a backup provider when one fails and remembers repeat answers. In a test, 112 errors became 0.
+Switches to a backup provider when one fails and remembers repeat answers. In a test, 112 errors became&nbsp;0.
 
 </td>
 <td width="33%" valign="top">
@@ -111,5 +111,5 @@ Every number is checked against the real records. A real AI model (Claude) got a
 | **NVIDIA** | [cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form. | Merged |
 | **Uber** | [h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | Merged |
 | **UMD Observatory** | [Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Four fixes accepted into a website that archives 50,000+ astronomy records. | 4 merged |
-| **Apple, Spotify, Netflix, Datadog, Google, Meta, Microsoft** | [Other projects](https://github.com/pulls?q=is%3Apr+author%3Aiwang-1+is%3Aopen+-user%3Aiwang-1) | Bug fixes sent to open source projects from these companies. | Waiting for review |
+| **Apple, Spotify, Netflix, Google and more** | [Other projects](https://github.com/pulls?q=is%3Apr+author%3Aiwang-1+is%3Aopen+-user%3Aiwang-1) | Bug fixes sent to open source projects from these companies and others, including Datadog, Meta and Microsoft. | Waiting for review |
 | **Research** | [Quantum language research](https://github.com/iwang-1/qnlp-optimizers) | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | Research |
