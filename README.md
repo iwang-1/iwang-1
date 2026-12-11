@@ -1,12 +1,10 @@
-<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. SDE intern at AWS. CS B.S./M.S. at Maryland, graduating May 2027." width="100%"></a>
+<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. SDE intern at AWS. Computer science at Maryland, graduating May 2027." width="100%"></a>
 
 ## About
 
-Hi, I'm Ivan. I'm finishing a combined bachelor's and master's in computer science at the University of Maryland, on the honors research track, and I graduate in May 2027.
+Hi, I'm Ivan. I'm studying computer science at the University of Maryland, with minors in Data Science and Philosophy, and I graduate in May 2027. I'm in the department's honors program, which is built around research with a faculty mentor.
 
-In summer 2026 I was a software engineering intern at AWS on EC2 Networking. I built an agent that moved seven production canaries (small programs that keep watch over a live service) from Scala to Java, cutting each one from about a week of work to about a day.
-
-I learn best by building things from scratch and testing them until I trust them.
+I learn best by building things from scratch and testing them until I trust them. This past summer I took that to AWS, where I interned on the EC2 Networking team.
 
 ## Outside of work
 
