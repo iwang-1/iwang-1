@@ -78,14 +78,6 @@ Retrying blindly double-booked in 12 of 12 runs. Checking first got it right 12 
 <tr>
 <td width="33%" valign="top">
 
-### 🧵 [testtrail](https://github.com/iwang-1/testtrail)
-**Picks which tests to re-run**
-
-On bugs I planted in a real project, it picked 5 of the 5 tests that failed.
-
-</td>
-<td width="33%" valign="top">
-
 ### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
 **A safe place for AI agents to run code**
 
@@ -100,30 +92,12 @@ Each task gets a throwaway container with no internet, a pass that only works fo
 Apps talk to one service, which can switch to a backup provider when one fails and remembers repeat answers. In a test with a pretend provider that failed 1 call in 4, the backup turned 112 errors into 0, and remembering answers skipped about 85% of calls to the provider.
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 ### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
 **An AI that answers money questions without making up numbers**
 
 Every number in an answer is checked against the real records first. In a test with a model rigged to invent numbers, the check blocked all 8 made-up answers. With it turned off, all 8 got through.
-
-</td>
-<td width="33%" valign="top">
-
-### 🚦 [rollout-kit](https://github.com/iwang-1/rollout-kit)
-**Tools for releasing software safely**
-
-Sets up AWS-style queues, databases and permissions as code, and rolls out a new version in steps, undoing it if a health check fails. Run on a pretend local AWS, never on real AWS.
-
-</td>
-<td width="33%" valign="top">
-
-### 🌊 [event-lakehouse](https://github.com/iwang-1/event-lakehouse)
-**Cleans up a live stream of events**
-
-Drops repeated events and adds up the rest by minute. In a test with 635 events it dropped 35 repeats, and all 34 one-minute totals matched an independent calculation.
 
 </td>
 </tr>
