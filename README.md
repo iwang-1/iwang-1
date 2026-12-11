@@ -69,9 +69,9 @@ A setup that runs an AI's code in AWS's chip simulator and feeds the errors back
 <td width="33%" valign="top">
 
 ### 🧪 [relaybench](https://github.com/iwang-1/relaybench)
-**A lab for testing AI agents**
+**A lab for testing AI agents that take actions**
 
-Retrying blindly double-booked in 12 of 12 runs. Checking first got it right 12 of 12.
+It shows what happens when something goes wrong halfway through, like a booking confirmation getting lost. An agent that just retried double-booked in 12 of 12 runs. One that checked first got it right 12 of 12. A real AI model passed 15 of 18 runs across six kinds of failure.
 
 </td>
 </tr>
@@ -81,7 +81,7 @@ Retrying blindly double-booked in 12 of 12 runs. Checking first got it right 12 
 ### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
 **A safe place for AI agents to run code**
 
-Each task gets a throwaway container with no internet, a pass that only works for that task, and a log that shows if anyone edited it. 8 tests.
+Each task gets a throwaway container with no internet, a pass that only works for that task, and a log that shows if anyone edited it. I wrote 109 tests that try to break it, and they found and fixed 8 real bugs.
 
 </td>
 <td width="33%" valign="top">
