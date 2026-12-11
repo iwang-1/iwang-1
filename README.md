@@ -117,20 +117,20 @@ It follows what each file depends on, so after a code change you only re-run the
 
 | Project | What it is | Result |
 |---|---|---|
-| [**local-jeopardy**](https://github.com/iwang-1/local-jeopardy) · TypeScript | A trivia game for friends: write your own clues, put the board on a big screen, and buzz in from your phone. | Same-Wi-Fi play with QR room invites |
-| [**buzzer-ios**](https://github.com/iwang-1/buzzer-ios) · Swift | The iPhone buzzer app for local-jeopardy. | Race-tested against the real server |
-| [**professor-ratings**](https://github.com/iwang-1/professor-ratings) · Python | Predicts a professor's star rating from what students wrote. | Best test R² of about 0.79 |
-| [**weather-attendance**](https://github.com/iwang-1/weather-attendance) · Python | Does weather change attendance? | A rain effect (p=0.025) vanishes (p=0.07) once trace-rain days stop counting as rain |
-| [**spillway-join**](https://github.com/iwang-1/spillway-join) · Rust | Joins two huge tables while using a fixed amount of memory. | Matches SQLite row for row; 2.6x faster with adaptive fanout |
-| [**batchwindow**](https://github.com/iwang-1/batchwindow) · Python | Groups AI requests into batches so fewer miss their deadlines. | Late requests 12 → 4 of 12 vs first-come-first-served, on small traces |
-| [**leasepost**](https://github.com/iwang-1/leasepost) · Python | A job queue where a paused worker can never submit a stale result. | 256 job histories validated across 8 workers, including killed processes |
-| [**minuteledger**](https://github.com/iwang-1/minuteledger) · Python | Running totals by time window that absorb late corrections. | 40 double-crash trials recover to output identical to a clean run |
+| [**local-jeopardy**](https://github.com/iwang-1/local-jeopardy) · TypeScript | A trivia game for friends: write your own clues, put the board on a big screen, and buzz in from your phone. | Everyone plays on the same Wi-Fi and joins with a QR code |
+| [**buzzer-ios**](https://github.com/iwang-1/buzzer-ios) · Swift | The iPhone buzzer app for local-jeopardy. | Tested against the real game server |
+| [**professor-ratings**](https://github.com/iwang-1/professor-ratings) · Python | Predicts a professor's star rating from what students wrote about them. | Explains about 79% of the variation in ratings on held-out data |
+| [**weather-attendance**](https://github.com/iwang-1/weather-attendance) · Python | Does weather change attendance? | A rain effect looked real, then disappeared once barely-wet days stopped counting as rain |
+| [**spillway-join**](https://github.com/iwang-1/spillway-join) · Rust | Combines two huge tables without running out of memory. | Gives the same answers as SQLite, and 2.6x faster once I tuned it |
+| [**batchwindow**](https://github.com/iwang-1/batchwindow) · Python | Groups AI requests into batches so fewer of them miss their deadline. | Late requests dropped from 12 to 4 out of 12 in my small tests |
+| [**leasepost**](https://github.com/iwang-1/leasepost) · Python | A job queue that keeps a slow or paused worker from handing in an out-of-date result. | Checked 256 job runs across 8 workers, including ones I killed on purpose |
+| [**minuteledger**](https://github.com/iwang-1/minuteledger) · Python | Running totals by time window that stay right even when late corrections arrive. | Crashed twice in a row 40 times and still matched a clean run every time |
 
 ## 🌍 Open source and research
 
 | | |
 |---|---|
-| ![merged](https://img.shields.io/badge/merged-2ea043?style=flat-square&logo=git&logoColor=white) **[Microsoft Edit](https://github.com/microsoft/edit/pull/1009)** | Fixed a crash on certain terminal input that lost unsaved work. |
-| ![merged](https://img.shields.io/badge/merged-2ea043?style=flat-square&logo=git&logoColor=white) **[Uber h3-go](https://github.com/uber/h3-go/pull/183)** | Fixed precision loss in cell areas near the north pole. |
-| ![4 merged](https://img.shields.io/badge/merged-×4-2ea043?style=flat-square&logo=git&logoColor=white) **[UMD Observatory data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged)** | Four merged pull requests to a web archive of astronomy data, 50,000+ records. |
-| ![research](https://img.shields.io/badge/research-1E4B7A?style=flat-square) **[Quantum language research](https://github.com/iwang-1/qnlp-optimizers)** | A team project comparing ways to train quantum models for sentence classification. My part was dataset preparation, experiment integration and documentation. |
+| ![merged](https://img.shields.io/badge/merged-6B5BD6?style=flat-square) **[Microsoft Edit](https://github.com/microsoft/edit/pull/1009)** | Fixed a bug where certain keystrokes made the text editor crash and lose unsaved work. |
+| ![merged](https://img.shields.io/badge/merged-6B5BD6?style=flat-square) **[Uber h3-go](https://github.com/uber/h3-go/pull/183)** | Fixed a rounding error in area measurements near the North Pole. |
+| ![4 merged](https://img.shields.io/badge/merged_×4-6B5BD6?style=flat-square) **[UMD Observatory data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged)** | Four fixes accepted into a website that archives 50,000+ astronomy images from UMD's telescope. |
+| ![research](https://img.shields.io/badge/research-3D6FE0?style=flat-square) **[Quantum language research](https://github.com/iwang-1/qnlp-optimizers)** | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. |
