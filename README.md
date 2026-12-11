@@ -60,12 +60,22 @@ Same answers as the original in all 24 test cases, run in AWS's chip simulator.
 </td>
 <td width="33%" valign="top">
 
+### 🧰 [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
+**Can an AI write code for AWS's AI chip?**
+
+A setup that runs an AI's code in AWS's chip simulator and feeds the errors back. I planted 116 bugs to test the tests: the simulator rejected 48, and my strict checker caught all 62 that gave wrong answers. The AI experiment itself is still to run.
+
+</td>
+<td width="33%" valign="top">
+
 ### 🧪 [relaybench](https://github.com/iwang-1/relaybench)
 **A lab for testing AI agents**
 
 Retrying blindly double-booked in 12 of 12 runs. Checking first got it right 12 of 12.
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 ### 🧵 [testtrail](https://github.com/iwang-1/testtrail)
@@ -74,14 +84,12 @@ Retrying blindly double-booked in 12 of 12 runs. Checking first got it right 12 
 On bugs I planted in a real project, it picked 5 of the 5 tests that failed.
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
-### 🚦 [rollout-kit](https://github.com/iwang-1/rollout-kit)
-**Tools for releasing software safely**
+### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
+**A safe place for AI agents to run code**
 
-Sets up AWS-style queues, databases and permissions as code, and rolls out a new version in steps, undoing it if a health check fails.
+Each task gets a throwaway container with no internet, a pass that only works for that task, and a log that shows if anyone edited it. 8 tests.
 
 </td>
 <td width="33%" valign="top">
@@ -90,14 +98,6 @@ Sets up AWS-style queues, databases and permissions as code, and rolls out a new
 **Who is allowed to see what**
 
 Works out who can open which document, the way sharing works in Google Docs, and merges edits made offline without losing them. Tested against a real database.
-
-</td>
-<td width="33%" valign="top">
-
-### 🔀 [spillway-join](https://github.com/iwang-1/spillway-join)
-**Combines two huge tables**
-
-Doesn't run out of memory. Same answers as SQLite, and 2.6x faster once tuned.
 
 </td>
 </tr>
