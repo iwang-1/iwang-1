@@ -63,7 +63,7 @@ A small language model rewritten for AWS's chip. It gave the same answers as the
 ### 🧰 [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
 **Can an AI write code for AWS's AI chip?**
 
-I planted 116 bugs to test my checker, and it caught all 62 that gave wrong answers. The AI experiment itself is next.
+With AWS's guide in the prompt, an AI wrote working chip code on the first try in 40 of 42 runs. Without the guide, only 5 of 42.
 
 </td>
 <td width="33%" valign="top">
