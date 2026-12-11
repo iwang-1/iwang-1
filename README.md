@@ -130,7 +130,7 @@ It follows what each file depends on, so after a code change you only re-run the
 
 | | |
 |---|---|
-| ![merged](https://img.shields.io/badge/merged-6B5BD6?style=flat-square) **[Microsoft Edit](https://github.com/microsoft/edit/pull/1009)** | Fixed a bug where certain keystrokes made the text editor crash and lose unsaved work. |
+| ![merged](https://img.shields.io/badge/merged-6B5BD6?style=flat-square) **[Microsoft Edit](https://github.com/microsoft/edit/pull/1009)** | Fixed a bug where certain input made the text editor crash and lose unsaved work. |
 | ![merged](https://img.shields.io/badge/merged-6B5BD6?style=flat-square) **[Uber h3-go](https://github.com/uber/h3-go/pull/183)** | Fixed a rounding error in area measurements near the North Pole. |
-| ![4 merged](https://img.shields.io/badge/merged_×4-6B5BD6?style=flat-square) **[UMD Observatory data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged)** | Four fixes accepted into a website that archives 50,000+ astronomy images from UMD's telescope. |
+| ![4 merged](https://img.shields.io/badge/merged_×4-6B5BD6?style=flat-square) **[UMD Observatory data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged)** | Four fixes accepted into a website that archives 50,000+ astronomy records from the UMD Observatory. |
 | ![research](https://img.shields.io/badge/research-3D6FE0?style=flat-square) **[Quantum language research](https://github.com/iwang-1/qnlp-optimizers)** | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. |
