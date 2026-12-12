@@ -31,7 +31,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 **A database on several machines**
 
-Keeps working when machines crash. Tested on 2.9 million simulated actions, nothing lost.
+Keeps working when machines crash. Tested on 2.5 million simulated actions, nothing lost.
 
 </td>
 <td width="33%" valign="top">
@@ -63,7 +63,7 @@ Finds the closest matches instantly. About 98% right, and ~33x faster than check
 
 **A small AI model for AWS's chip**
 
-A small language model rewritten for AWS's chip. It matches the original; 25 of 25 bugs caught.
+A small language model rewritten for AWS's chip. It matches the original; 34 of 34 bugs caught.
 
 </td>
 <td width="33%" valign="top">
