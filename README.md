@@ -130,6 +130,7 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 | **NVIDIA**<br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form. | ✅&nbsp;Merged |
 | **Uber**<br>[h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | ✅&nbsp;Merged |
 | **Microsoft**<br>[Edit](https://github.com/microsoft/edit/pull/1009) | Fixed a bug where certain input made the text editor crash and lose unsaved work. | ✅&nbsp;Merged |
+| **Confluent**<br>[confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go/pull/1658) | Fixed old cached data being kept after a schema was deleted. | ✅&nbsp;Merged |
 | **UMD Observatory**<br>[Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Fixes accepted into a website that archives 50,000+ astronomy records. | ✅&nbsp;Merged |
 | **Netflix, Notion, Snowflake**<br>[Other projects](https://github.com/search?q=author%3Aiwang-1+-user%3Aiwang-1+is%3Apr+is%3Aopen&type=pullrequests) | Bug fixes sent to open source projects, including ones at Apple, Google, Meta, Spotify, Datadog and others. | 🔄&nbsp;In&nbsp;review |
 | **Research**<br>[Quantum language research](https://github.com/iwang-1/qnlp-optimizers) | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | 🔬&nbsp;Research |
