@@ -129,6 +129,7 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 |---|---|---|
 | **Apple**<br>[servicetalk](https://github.com/apple/servicetalk/pull/3766) | Removed outdated workaround code from a networking library. | ✅&nbsp;Merged |
 | **NVIDIA**<br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form. | ✅&nbsp;Merged |
+| **Meta**<br>[time](https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f) | Fixed an NTP rollover bug that could turn a 2036 timestamp into a date in 1900. | ✅&nbsp;Merged |
 | **Uber**<br>[h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | ✅&nbsp;Merged |
 | **Microsoft**<br>[Edit](https://github.com/microsoft/edit/pull/1009) | Fixed a bug where certain input made the text editor crash and lose unsaved work. | ✅&nbsp;Merged |
 | **Confluent**<br>[confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go/pull/1658) | Fixed old cached data being kept after a schema was deleted. | ✅&nbsp;Merged |
