@@ -125,15 +125,15 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 
 ## 🌍 Open source and research
 
-| Where | What I did | Status |
+| Where | Fix | Status |
 |---|---|---|
 | **Apple**<br>[servicetalk](https://github.com/apple/servicetalk/pull/3766) | Removed outdated workaround code from a networking library. | ✅&nbsp;Merged |
 | **NVIDIA**<br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form. | ✅&nbsp;Merged |
 | **Meta**<br>[time](https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f) | Fixed an NTP rollover bug that could turn a 2036 timestamp into a date in 1900. | ✅&nbsp;Merged |
 | **Uber**<br>[h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | ✅&nbsp;Merged |
 | **Microsoft**<br>[Edit](https://github.com/microsoft/edit/pull/1009) | Fixed a bug where certain input made the text editor crash and lose unsaved work. | ✅&nbsp;Merged |
-| **Microsoft**<br>[mimalloc](https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b) | Reported undefined behavior in Microsoft’s memory allocator on ARM. The maintainer fixed it and credited [my PR](https://github.com/microsoft/mimalloc/pull/1491). | ✅&nbsp;Fixed&nbsp;upstream |
 | **Confluent**<br>[confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go/pull/1658) | Fixed old cached data being kept after a schema was deleted. | ✅&nbsp;Merged |
 | **UMD Observatory**<br>[Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Fixes accepted into a website that archives 50,000+ astronomy records. | ✅&nbsp;Merged |
+| **Microsoft**<br>[mimalloc](https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b) | Reported undefined behavior in Microsoft’s memory allocator on ARM. The maintainer fixed it and credited [my PR](https://github.com/microsoft/mimalloc/pull/1491). | 🛠️&nbsp;Fixed |
 | **Netflix, Notion, Snowflake**<br>[Other projects](https://github.com/search?q=author%3Aiwang-1+-user%3Aiwang-1+is%3Apr+is%3Aopen&type=pullrequests) | Bug fixes sent to open source projects, including ones at Google, Meta, Spotify, Datadog and others. | 🔄&nbsp;In&nbsp;review |
 | **Research**<br>[Quantum language research](https://github.com/iwang-1/qnlp-optimizers) | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | 🔬&nbsp;Research |
