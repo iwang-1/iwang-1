@@ -14,19 +14,19 @@
 
 </div>
 
-## 👋 About
+## About
 
 Hi, I'm Ivan. I'm studying computer science at the University of Maryland, with minors in Data Science and Philosophy, and I'm in the department's honors program, which is built around research with a faculty mentor. I graduate in May 2027, and this past summer I interned at AWS as a software development engineer on the EC2 Networking team.
 
 Outside of work I like mechanical keyboards, rock climbing, and keeping up with where the tech industry is heading.
 
-## 🚀 What I built
+## What I built
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🧭 [parallax-kv](https://github.com/iwang-1/parallax-kv)
+### [parallax-kv](https://github.com/iwang-1/parallax-kv)
 <img src="assets/cards/parallax-kv.svg" width="100%" alt="A write reaches the leader server, which copies it to two other servers">
 
 **A database on several machines**
@@ -36,7 +36,7 @@ Keeps working when machines crash. Tested on 2.5 million simulated actions, noth
 </td>
 <td width="33%" valign="top">
 
-### 💾 [accretion-db](https://github.com/iwang-1/accretion-db)
+### [accretion-db](https://github.com/iwang-1/accretion-db)
 <img src="assets/cards/accretion-db.svg" width="100%" alt="Writes collect in memory, then move to disk together as one block">
 
 **A power-cut-proof database**
@@ -46,7 +46,7 @@ Anything it said was saved is still there after a power cut. Tested at 330 diffe
 </td>
 <td width="33%" valign="top">
 
-### 🧲 [lodestone](https://github.com/iwang-1/lodestone)
+### [lodestone](https://github.com/iwang-1/lodestone)
 <img src="assets/cards/lodestone.svg" width="100%" alt="A search point connects to the few items closest to it">
 
 **A fast search for similar things**
@@ -58,7 +58,7 @@ Finds the closest matches instantly. About 98% right, and ~33x faster than check
 <tr>
 <td width="33%" valign="top">
 
-### 🔌 [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
+### [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
 <img src="assets/cards/nki-tiny-llama.svg" width="100%" alt="The same model written two ways gives the same next word">
 
 **A small AI model for AWS's chip**
@@ -68,7 +68,7 @@ A small language model rewritten for AWS's chip. It matches the original; 34 of 
 </td>
 <td width="33%" valign="top">
 
-### 🧰 [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
+### [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
 <img src="assets/cards/nki-repair-bench.svg" width="100%" alt="A program with a planted bug goes to a checker, which catches it">
 
 **Can an AI write AWS chip code?**
@@ -78,7 +78,7 @@ With AWS's guide, an AI wrote working chip code first try in 100 of 102 runs; wi
 </td>
 <td width="33%" valign="top">
 
-### 🧪 [relaybench](https://github.com/iwang-1/relaybench)
+### [relaybench](https://github.com/iwang-1/relaybench)
 <img src="assets/cards/relaybench.svg" width="100%" alt="After a timeout, blind retry books twice while checking first books once">
 
 **A lab for testing AI agents**
@@ -90,7 +90,7 @@ When a step fails halfway, blind retries double-booked 12 of 12 times; checking 
 <tr>
 <td width="33%" valign="top">
 
-### 🛡️ [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
+### [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
 <img src="assets/cards/agent-sandbox.svg" width="100%" alt="An agent with a signed pass runs inside a locked container; an out of scope request is denied">
 
 **A safe place for AI agents**
@@ -100,7 +100,7 @@ Each task gets a locked-down container and a pass that only works for it. 159 te
 </td>
 <td width="33%" valign="top">
 
-### 🚪 [llm-gateway](https://github.com/iwang-1/llm-gateway)
+### [llm-gateway](https://github.com/iwang-1/llm-gateway)
 <img src="assets/cards/llm-gateway.svg" width="100%" alt="A request to a failing provider is retried on a backup provider">
 
 **One front door for AI models**
@@ -110,7 +110,7 @@ Switches to a backup provider when one fails and remembers repeat answers. Error
 </td>
 <td width="33%" valign="top">
 
-### 📒 [ledger-agent](https://github.com/iwang-1/ledger-agent)
+### [ledger-agent](https://github.com/iwang-1/ledger-agent)
 <img src="assets/cards/ledger-agent.svg" width="100%" alt="An answer is checked against the real records before it is accepted">
 
 **An AI that checks its numbers**
@@ -123,19 +123,19 @@ Every number is checked against the real records. Of 109 hard questions it got 1
 
 More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 
-## 🌍 Open source and research
+## Open source and research
 
 | Where | Fix | Status |
 |---|---|---|
-| **Apple**<br>[servicetalk](https://github.com/apple/servicetalk/pull/3766) | Removed outdated workaround code from a networking library. | ✅&nbsp;Merged |
-| **NVIDIA**<br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form. | ✅&nbsp;Merged |
-| **Meta**<br>[time](https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f) | Fixed an NTP rollover bug that could turn a 2036 timestamp into a date in 1900. | ✅&nbsp;Merged |
-| **Uber**<br>[h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | ✅&nbsp;Merged |
-| **Microsoft**<br>[Edit](https://github.com/microsoft/edit/pull/1009) | Fixed a bug where certain input made the text editor crash and lose unsaved work. | ✅&nbsp;Merged |
-| **Confluent**<br>[confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go/pull/1658) | Fixed old cached data being kept after a schema was deleted. | ✅&nbsp;Merged |
-| **Notion**<br>[notion-sdk-js](https://github.com/makenotion/notion-sdk-js/pull/858) | Fixed query settings being silently dropped from requests. | ✅&nbsp;Merged |
-| **DoorDash**<br>[oapi-codegen-dd](https://github.com/doordash-oss/oapi-codegen-dd/pull/213) | Fixed a code generator dropping the word “null” when it was a valid option. | ✅&nbsp;Merged |
-| **UMD Observatory**<br>[Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Fixes accepted into a website that archives 50,000+ astronomy records. | ✅&nbsp;Merged |
-| **Microsoft**<br>[mimalloc](https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b) | Reported undefined behavior in Microsoft’s memory allocator on ARM. The maintainer fixed it and credited [my PR](https://github.com/microsoft/mimalloc/pull/1491). | 🛠️&nbsp;Fixed |
-| **Netflix, Snowflake, Spotify**<br>[Other projects](https://github.com/search?q=author%3Aiwang-1+-user%3Aiwang-1+is%3Apr+is%3Aopen&type=pullrequests) | Bug fixes sent to open source projects, including ones at Google, Meta, Datadog, Pinterest and others. | 🔄&nbsp;In&nbsp;review |
-| **Research**<br>[Quantum language research](https://github.com/iwang-1/qnlp-optimizers) | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | 🔬&nbsp;Research |
+| **Apple**<br>[servicetalk](https://github.com/apple/servicetalk/pull/3766) | Removed outdated workaround code from a networking library. | Merged |
+| **NVIDIA**<br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form. | Merged |
+| **Meta**<br>[time](https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f) | Fixed an NTP rollover bug that could turn a 2036 timestamp into a date in 1900. | Merged |
+| **Uber**<br>[h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | Merged |
+| **Microsoft**<br>[Edit](https://github.com/microsoft/edit/pull/1009) | Fixed a bug where certain input made the text editor crash and lose unsaved work. | Merged |
+| **Confluent**<br>[confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go/pull/1658) | Fixed old cached data being kept after a schema was deleted. | Merged |
+| **Notion**<br>[notion-sdk-js](https://github.com/makenotion/notion-sdk-js/pull/858) | Fixed query settings being silently dropped from requests. | Merged |
+| **DoorDash**<br>[oapi-codegen-dd](https://github.com/doordash-oss/oapi-codegen-dd/pull/213) | Fixed a code generator dropping the word “null” when it was a valid option. | Merged |
+| **UMD Observatory**<br>[Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Fixes accepted into a website that archives 50,000+ astronomy records. | Merged |
+| **Microsoft**<br>[mimalloc](https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b) | Reported undefined behavior in Microsoft’s memory allocator on ARM. The maintainer fixed it and credited [my PR](https://github.com/microsoft/mimalloc/pull/1491). | Fixed |
+| **Netflix, Snowflake, Spotify**<br>[Other projects](https://github.com/search?q=author%3Aiwang-1+-user%3Aiwang-1+is%3Apr+is%3Aopen&type=pullrequests) | Bug fixes sent to open source projects, including ones at Google, Meta, Datadog, Pinterest and others. | In&nbsp;review |
+| **Research**<br>[Quantum language research](https://github.com/iwang-1/qnlp-optimizers) | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | Research |
