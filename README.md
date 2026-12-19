@@ -51,7 +51,7 @@ Anything it said was saved is still there after a power cut. Tested at 330 diffe
 
 **A fast search for similar things**
 
-Finds the closest matches instantly. About 98% right, and ~33x faster than checking all.
+Finds the closest matches instantly. About 98% right, and about 10x faster than checking all.
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Finds the closest matches instantly. About 98% right, and ~33x faster than check
 
 **A small AI model for AWS's chip**
 
-A small language model rewritten for AWS's chip. It matches the original; 34 of 34 bugs caught.
+A small language model rewritten for AWS's chip. It matches the original; 36 of 36 bugs caught.
 
 </td>
 <td width="33%" valign="top">
@@ -95,7 +95,7 @@ When a step fails halfway, blind retries double-booked 12 of 12 times; checking 
 
 **A safe place for AI agents**
 
-Each task gets a locked-down container and a pass that only works for it. 159 tests check it.
+Each task gets a locked-down container and a pass that only works for it. 185 tests check it.
 
 </td>
 <td width="33%" valign="top">
