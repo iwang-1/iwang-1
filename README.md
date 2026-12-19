@@ -31,7 +31,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 **A database on several machines**
 
-Keeps working when machines crash. Tested on 2.5 million simulated actions, nothing lost.
+Keeps working when machines crash. Tested on 2.65 million simulated actions, nothing lost.
 
 </td>
 <td width="33%" valign="top">
