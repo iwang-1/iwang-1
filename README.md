@@ -137,6 +137,12 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 | **DoorDash**<br>[oapi-codegen-dd](https://github.com/doordash-oss/oapi-codegen-dd/pull/213) | Fixed a code generator dropping the word “null” when it was a valid option. | Merged |
 | **Spotify**<br>[luigi](https://github.com/spotify/luigi/pull/3494) | Fixed saved list values with true, none or dictionary items failing to load. | Merged |
 | **OpenSSF**<br>[cve-bin-tool](https://github.com/ossf/cve-bin-tool/pull/6251) | Fixed a security scanner skipping some Debian packages when reading a package list. | Merged |
+| **Fly.io**<br>[flyctl](https://github.com/superfly/flyctl/pull/6337) | Fixed a command line tool cutting a secret's value off at the first # sign when importing secrets. | Merged |
+| **Fly.io**<br>[flyctl](https://github.com/superfly/flyctl/pull/6441) | Fixed a crash when the tool read a version number with an empty part. | Merged |
+| **Discord**<br>[discord-api-docs](https://github.com/discord/discord-api-docs/pull/8801) | Fixed invalid JSON in three examples in the API documentation. | Merged |
+| **Mistral AI**<br>[mistral-common](https://github.com/mistralai/mistral-common/pull/588) | Fixed PNG images with a transparent color showing the wrong background when prepared for a model. | Merged |
+| **Apple**<br>[swift-nio](https://github.com/apple/swift-nio/pull/3791) | Fixed a test in a networking library that failed at random. | Merged |
+| **NVIDIA**<br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/1318) | Fixed a complex-number waveform silently losing its imaginary part. | Merged |
 | **UMD Observatory**<br>[Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Fixes accepted into a website that archives 50,000+ astronomy records. | Merged |
 | **Microsoft**<br>[mimalloc](https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b) | Reported undefined behavior in Microsoft’s memory allocator on ARM. The maintainer fixed it and credited [my PR](https://github.com/microsoft/mimalloc/pull/1491). | Fixed |
 | **Netflix, Snowflake, Datadog**<br>[Other projects](https://github.com/search?q=author%3Aiwang-1+-user%3Aiwang-1+is%3Apr+is%3Aopen&type=pullrequests) | Bug fixes sent to open source projects, including ones at Google, Meta, Datadog, Pinterest and others. | In&nbsp;review |
