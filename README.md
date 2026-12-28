@@ -172,18 +172,46 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 <!-- counted: https://github.com/uber/h3-go/pull/183 -->
 <!-- counted: https://github.com/uber/h3-js/pull/257 -->
 
-<table width="100%">
+<table>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adatabricks+org%3Adatabrickslabs&amp;type=pullrequests"><b>Databricks</b><br>3&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANetflix&amp;type=pullrequests"><b>Netflix</b><br>4&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle&amp;type=pullrequests"><b>Google</b><br>4&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANVIDIA+org%3ANVIDIA-NeMo&amp;type=pullrequests"><b>NVIDIA</b><br>11&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="56"><img src="https://github.com/databricks.png?size=96" width="28" alt="Databricks logo"></td>
+<td><b>Databricks</b><br>Config language checks and data type handling<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adatabricks+org%3Adatabrickslabs&amp;type=pullrequests"><b>3</b><br>merged</a></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aapple&amp;type=pullrequests"><b>Apple</b><br>2&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Ameta&amp;type=pullrequests"><b>Meta</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Auber&amp;type=pullrequests"><b>Uber</b><br>3&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amistralai&amp;type=pullrequests"><b>Mistral&nbsp;AI</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="56"><img src="https://github.com/Netflix.png?size=96" width="28" alt="Netflix logo"></td>
+<td><b>Netflix</b><br>Monitoring, metrics and video quality tools<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANetflix&amp;type=pullrequests"><b>4</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/google.png?size=96" width="28" alt="Google logo"></td>
+<td><b>Google</b><br>Profiler, cloud storage and developer libraries<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle&amp;type=pullrequests"><b>4</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/NVIDIA.png?size=96" width="28" alt="NVIDIA logo"></td>
+<td><b>NVIDIA</b><br>Storage, AI training, GPU health and quantum tools<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANVIDIA+org%3ANVIDIA-NeMo&amp;type=pullrequests"><b>11</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/apple.png?size=96" width="28" alt="Apple logo"></td>
+<td><b>Apple</b><br>Two networking libraries<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aapple&amp;type=pullrequests"><b>2</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/meta.png?size=96" width="28" alt="Meta logo"></td>
+<td><b>Meta</b><br>Abuse detection, plus a time-sync fix<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Ameta&amp;type=pullrequests"><b>1</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/uber.png?size=96" width="28" alt="Uber logo"></td>
+<td><b>Uber</b><br>Map grid and cause-and-effect libraries<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Auber&amp;type=pullrequests"><b>3</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/mistralai.png?size=96" width="28" alt="Mistral AI logo"></td>
+<td><b>Mistral AI</b><br>Image preparation for AI models<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amistralai&amp;type=pullrequests"><b>1</b><br>merged</a></td>
 </tr>
 </table>
 
@@ -191,23 +219,61 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 <summary><b>More companies and projects</b></summary>
 <br>
 
-<table width="100%">
+<table>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>Microsoft</b><br>2&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aspotify&amp;type=pullrequests"><b>Spotify</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&amp;type=pullrequests"><b>Pinterest</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Asuperfly&amp;type=pullrequests"><b>Fly.io</b><br>3&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="56"><img src="https://github.com/microsoft.png?size=96" width="28" alt="Microsoft logo"></td>
+<td><b>Microsoft</b><br>Text editor and container image cleanup<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>2</b><br>merged</a></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adiscord&amp;type=pullrequests"><b>Discord</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amakenotion&amp;type=pullrequests"><b>Notion</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adoordash-oss&amp;type=pullrequests"><b>DoorDash</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aconfluentinc&amp;type=pullrequests"><b>Confluent</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="56"><img src="https://github.com/spotify.png?size=96" width="28" alt="Spotify logo"></td>
+<td><b>Spotify</b><br>Saved settings in a workflow tool<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aspotify&amp;type=pullrequests"><b>1</b><br>merged</a></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aossf&amp;type=pullrequests"><b>OpenSSF</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aludwig-ai&amp;type=pullrequests"><b>Ludwig</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
-<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Awarnerem&amp;type=pullrequests"><b>UMD&nbsp;Observatory</b><br>4&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="56"><img src="https://github.com/pinterest.png?size=96" width="28" alt="Pinterest logo"></td>
+<td><b>Pinterest</b><br>A code checking tool<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&amp;type=pullrequests"><b>1</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/superfly.png?size=96" width="28" alt="Fly.io logo"></td>
+<td><b>Fly.io</b><br>Command line tool for deploying apps<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Asuperfly&amp;type=pullrequests"><b>3</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/discord.png?size=96" width="28" alt="Discord logo"></td>
+<td><b>Discord</b><br>API documentation<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adiscord&amp;type=pullrequests"><b>1</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/makenotion.png?size=96" width="28" alt="Notion logo"></td>
+<td><b>Notion</b><br>JavaScript library for the Notion API<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amakenotion&amp;type=pullrequests"><b>1</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/doordash-oss.png?size=96" width="28" alt="DoorDash logo"></td>
+<td><b>DoorDash</b><br>A code generator<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adoordash-oss&amp;type=pullrequests"><b>1</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/confluentinc.png?size=96" width="28" alt="Confluent logo"></td>
+<td><b>Confluent</b><br>Kafka library for Go<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aconfluentinc&amp;type=pullrequests"><b>1</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/ossf.png?size=96" width="28" alt="OpenSSF logo"></td>
+<td><b>OpenSSF</b><br>A security scanner<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aossf&amp;type=pullrequests"><b>1</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://github.com/ludwig-ai.png?size=96" width="28" alt="Ludwig logo"></td>
+<td><b>Ludwig</b><br>A machine learning framework<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aludwig-ai&amp;type=pullrequests"><b>1</b><br>merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56">🔭</td>
+<td><b>UMD Observatory</b><br>Astronomy data archive website<br><img src="assets/spacer.svg" width="600" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Awarnerem&amp;type=pullrequests"><b>4</b><br>merged</a></td>
 </tr>
 </table>
 
