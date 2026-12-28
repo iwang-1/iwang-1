@@ -2,7 +2,7 @@
 
 <a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland. Trying out different CS projects on GitHub. Software Development Engineer Intern at AWS." width="100%"></a>
 
-<p>Open source fixes merged at <a href="#merged-open-source-contributions"><b>Databricks, Netflix, Google, NVIDIA, Apple, Meta, Uber, Mistral AI</b> and more</a>.</p>
+<p>Open source fixes merged at <a href="#merged-open-source-contributions"><b>Databricks, Netflix, Google, NVIDIA, Apple</b> and more</a>.</p>
 
 <p>
   <img alt="AWS SDE Intern, Summer 2026" src="https://img.shields.io/badge/AWS-SDE_Intern_·_Summer_2026-A6431E?labelColor=7A2F14&style=for-the-badge&logo=amazonwebservices&logoColor=white">
