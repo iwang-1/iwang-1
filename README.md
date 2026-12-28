@@ -96,6 +96,13 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <td><b>Apple</b><br>Fixed a <a href="https://github.com/apple/swift-nio/pull/3791">randomly failing test</a> and <a href="https://github.com/apple/servicetalk/pull/3766">removed outdated code</a> in two networking libraries<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aapple&amp;type=pullrequests"><b>2</b>&nbsp;merged</a></td>
 </tr>
+</table>
+
+<details>
+<summary><b>More companies and projects</b></summary>
+<br>
+
+<table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/meta-icon.svg" width="28" alt="Meta logo"></td>
 <td><b>Meta</b><br><a href="https://github.com/meta/ThreatExchange/pull/2163">Removes withdrawn image fingerprints</a> and stops a <a href="https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f">2036 date turning into 1900</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
@@ -111,13 +118,6 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <td><b>Mistral AI</b><br><a href="https://github.com/mistralai/mistral-common/pull/588">Stopped transparent images getting the wrong background before reaching an AI model</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amistralai&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
 </tr>
-</table>
-
-<details>
-<summary><b>More companies and projects</b></summary>
-<br>
-
-<table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/microsoft-icon.svg" width="28" alt="Microsoft logo"></td>
 <td><b>Microsoft</b><br>Fixed a <a href="https://github.com/microsoft/edit/pull/1009">text editor crash that lost unsaved work</a> and <a href="https://github.com/Azure/acr-cli/pull/775">unsafe image cleanup input</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
