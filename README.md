@@ -22,109 +22,6 @@ Hi, I'm Ivan. I'm studying computer science at the University of Maryland, with 
 
 Outside of work I like mechanical keyboards, rock climbing, and keeping up with where the tech industry is heading.
 
-## What I built
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### [parallax-kv](https://github.com/iwang-1/parallax-kv)
-<img src="assets/cards/parallax-kv.svg" width="100%" alt="A write reaches the leader server, which copies it to two other servers">
-
-**A database on several machines**
-
-Keeps working when machines crash. Tested on 2.65 million simulated actions, nothing lost.
-
-</td>
-<td width="33%" valign="top">
-
-### [accretion-db](https://github.com/iwang-1/accretion-db)
-<img src="assets/cards/accretion-db.svg" width="100%" alt="Writes collect in memory, then move to disk together as one block">
-
-**A power-cut-proof database**
-
-Anything it said was saved is still there after a power cut. Tested at 330 different moments.
-
-</td>
-<td width="33%" valign="top">
-
-### [lodestone](https://github.com/iwang-1/lodestone)
-<img src="assets/cards/lodestone.svg" width="100%" alt="A search point connects to the few items closest to it">
-
-**A fast search for similar things**
-
-Finds the closest matches instantly. About 98% right, and about 10x faster than checking all.
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-### [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
-<img src="assets/cards/nki-tiny-llama.svg" width="100%" alt="The same model written two ways gives the same next word">
-
-**A small AI model for AWS's chip**
-
-A small language model rewritten for AWS's chip. It matches the original; 36 of 36 bugs caught.
-
-</td>
-<td width="33%" valign="top">
-
-### [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
-<img src="assets/cards/nki-repair-bench.svg" width="100%" alt="A program with a planted bug goes to a checker, which catches it">
-
-**Can an AI write AWS chip code?**
-
-With AWS's guide, an AI wrote working chip code first try in 100 of 102 runs; without, 18.
-
-</td>
-<td width="33%" valign="top">
-
-### [relaybench](https://github.com/iwang-1/relaybench)
-<img src="assets/cards/relaybench.svg" width="100%" alt="After a timeout, blind retry books twice while checking first books once">
-
-**A lab for testing AI agents**
-
-When a step fails halfway, blind retries double-booked 12 of 12 times; checking first never did.
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-### [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
-<img src="assets/cards/agent-sandbox.svg" width="100%" alt="An agent with a signed pass runs inside a locked container; an out of scope request is denied">
-
-**A safe place for AI agents**
-
-Each task gets a locked-down container and a pass that only works for it. 185 tests check it.
-
-</td>
-<td width="33%" valign="top">
-
-### [llm-gateway](https://github.com/iwang-1/llm-gateway)
-<img src="assets/cards/llm-gateway.svg" width="100%" alt="A request to a failing provider is retried on a backup provider">
-
-**One front door for AI models**
-
-Switches to a backup provider when one fails and remembers repeat answers. Errors 25% to 0%.
-
-</td>
-<td width="33%" valign="top">
-
-### [ledger-agent](https://github.com/iwang-1/ledger-agent)
-<img src="assets/cards/ledger-agent.svg" width="100%" alt="An answer is checked against the real records before it is accepted">
-
-**An AI that checks its numbers**
-
-Every number is checked against the real records. Of 109 hard questions it got 106 right.
-
-</td>
-</tr>
-</table>
-
-More on my [repositories page](https://github.com/iwang-1?tab=repositories).
-
 ## Merged open source contributions
 <!-- counted: https://github.com/Azure/acr-cli/pull/775 -->
 <!-- counted: https://github.com/NVIDIA-NeMo/Automodel/pull/5522 -->
@@ -279,3 +176,106 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 </table>
 
 </details>
+
+## What I built
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### [parallax-kv](https://github.com/iwang-1/parallax-kv)
+<img src="assets/cards/parallax-kv.svg" width="100%" alt="A write reaches the leader server, which copies it to two other servers">
+
+**A database on several machines**
+
+Keeps working when machines crash. Tested on 2.65 million simulated actions, nothing lost.
+
+</td>
+<td width="33%" valign="top">
+
+### [accretion-db](https://github.com/iwang-1/accretion-db)
+<img src="assets/cards/accretion-db.svg" width="100%" alt="Writes collect in memory, then move to disk together as one block">
+
+**A power-cut-proof database**
+
+Anything it said was saved is still there after a power cut. Tested at 330 different moments.
+
+</td>
+<td width="33%" valign="top">
+
+### [lodestone](https://github.com/iwang-1/lodestone)
+<img src="assets/cards/lodestone.svg" width="100%" alt="A search point connects to the few items closest to it">
+
+**A fast search for similar things**
+
+Finds the closest matches instantly. About 98% right, and about 10x faster than checking all.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### [nki-tiny-llama](https://github.com/iwang-1/nki-tiny-llama)
+<img src="assets/cards/nki-tiny-llama.svg" width="100%" alt="The same model written two ways gives the same next word">
+
+**A small AI model for AWS's chip**
+
+A small language model rewritten for AWS's chip. It matches the original; 36 of 36 bugs caught.
+
+</td>
+<td width="33%" valign="top">
+
+### [nki-repair-bench](https://github.com/iwang-1/nki-repair-bench)
+<img src="assets/cards/nki-repair-bench.svg" width="100%" alt="A program with a planted bug goes to a checker, which catches it">
+
+**Can an AI write AWS chip code?**
+
+With AWS's guide, an AI wrote working chip code first try in 100 of 102 runs; without, 18.
+
+</td>
+<td width="33%" valign="top">
+
+### [relaybench](https://github.com/iwang-1/relaybench)
+<img src="assets/cards/relaybench.svg" width="100%" alt="After a timeout, blind retry books twice while checking first books once">
+
+**A lab for testing AI agents**
+
+When a step fails halfway, blind retries double-booked 12 of 12 times; checking first never did.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### [agent-sandbox](https://github.com/iwang-1/agent-sandbox)
+<img src="assets/cards/agent-sandbox.svg" width="100%" alt="An agent with a signed pass runs inside a locked container; an out of scope request is denied">
+
+**A safe place for AI agents**
+
+Each task gets a locked-down container and a pass that only works for it. 185 tests check it.
+
+</td>
+<td width="33%" valign="top">
+
+### [llm-gateway](https://github.com/iwang-1/llm-gateway)
+<img src="assets/cards/llm-gateway.svg" width="100%" alt="A request to a failing provider is retried on a backup provider">
+
+**One front door for AI models**
+
+Switches to a backup provider when one fails and remembers repeat answers. Errors 25% to 0%.
+
+</td>
+<td width="33%" valign="top">
+
+### [ledger-agent](https://github.com/iwang-1/ledger-agent)
+<img src="assets/cards/ledger-agent.svg" width="100%" alt="An answer is checked against the real records before it is accepted">
+
+**An AI that checks its numbers**
+
+Every number is checked against the real records. Of 109 hard questions it got 106 right.
+
+</td>
+</tr>
+</table>
+
+More on my [repositories page](https://github.com/iwang-1?tab=repositories).
