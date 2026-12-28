@@ -176,42 +176,42 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 <table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/databricks.svg?color=%23ff3621" width="28" alt="Databricks logo"></td>
-<td><b>Databricks</b><br><a href="https://github.com/databricks/sjsonnet/pull/1129">Config language checks</a> and <a href="https://github.com/databrickslabs/ontobricks/pull/390">data type handling</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>Databricks</b><br>Config language now rejects <a href="https://github.com/databricks/sjsonnet/pull/1129">stray fields</a> and <a href="https://github.com/databricks/sjsonnet/pull/1130">repeated names</a>; <a href="https://github.com/databrickslabs/ontobricks/pull/390">data types survive export</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adatabricks+org%3Adatabrickslabs&amp;type=pullrequests"><b>3</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/netflix.svg?color=%23e50914" width="28" alt="Netflix logo"></td>
-<td><b>Netflix</b><br><a href="https://github.com/Netflix/atlas/pull/2092">Monitoring</a>, <a href="https://github.com/Netflix/spectator/pull/1368">metrics</a> and <a href="https://github.com/Netflix/sureal/pull/70">video quality</a> tools<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>Netflix</b><br>Fixed <a href="https://github.com/Netflix/atlas/pull/2092">monitoring data bugs</a>, <a href="https://github.com/Netflix/spectator/pull/1368">web request metrics</a> and <a href="https://github.com/Netflix/sureal/pull/70">video quality scoring</a> settings<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANetflix&amp;type=pullrequests"><b>4</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/google-icon.svg" width="28" alt="Google logo"></td>
-<td><b>Google</b><br><a href="https://github.com/google/pprof/pull/1083">Profiler</a>, <a href="https://github.com/google/go-cloud/pull/3928">cloud storage</a> and <a href="https://github.com/google/go-github/pull/4899">developer libraries</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>Google</b><br>Fixed bugs in a <a href="https://github.com/google/pprof/pull/1083">profiler</a>, <a href="https://github.com/google/go-cloud/pull/3928">cloud storage</a>, a <a href="https://github.com/google/go-github/pull/4899">GitHub library</a> and <a href="https://github.com/GoogleCloudPlatform/knowledge-compiler/pull/59">slide text extraction</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle+org%3AGoogleCloudPlatform&amp;type=pullrequests"><b>5</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/nvidia.svg?color=%2376b900" width="28" alt="NVIDIA logo"></td>
-<td><b>NVIDIA</b><br><a href="https://github.com/NVIDIA/aistore/pull/448">Storage</a>, <a href="https://github.com/NVIDIA-NeMo/Automodel/pull/5522">AI training</a>, <a href="https://github.com/NVIDIA/NVSentinel/pull/2874">GPU health</a> and <a href="https://github.com/NVIDIA/cudaq-pulse/pull/1318">quantum</a> tools<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>NVIDIA</b><br>Fixed <a href="https://github.com/NVIDIA/aistore/pull/448">lost upload data</a>, <a href="https://github.com/NVIDIA-NeMo/Automodel/pull/5522">AI training inputs</a>, <a href="https://github.com/NVIDIA/NVSentinel/pull/2874">GPU health checks</a> and <a href="https://github.com/NVIDIA/cudaq-pulse/pull/1318">quantum code errors</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANVIDIA+org%3ANVIDIA-NeMo&amp;type=pullrequests"><b>11</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/apple.svg?color=%238b949e" width="28" alt="Apple logo"></td>
-<td><b>Apple</b><br>Two networking libraries: <a href="https://github.com/apple/swift-nio/pull/3791">swift-nio</a> and <a href="https://github.com/apple/servicetalk/pull/3766">servicetalk</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>Apple</b><br>Fixed a <a href="https://github.com/apple/swift-nio/pull/3791">randomly failing test</a> and <a href="https://github.com/apple/servicetalk/pull/3766">removed outdated code</a> in two networking libraries<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aapple&amp;type=pullrequests"><b>2</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/meta-icon.svg" width="28" alt="Meta logo"></td>
-<td><b>Meta</b><br><a href="https://github.com/meta/ThreatExchange/pull/2163">Abuse detection</a>, plus a <a href="https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f">time-sync fix</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>Meta</b><br><a href="https://github.com/meta/ThreatExchange/pull/2163">Removes withdrawn image fingerprints</a> and stops a <a href="https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f">2036 date turning into 1900</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Ameta&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/uber.svg?color=%238b949e" width="28" alt="Uber logo"></td>
-<td><b>Uber</b><br><a href="https://github.com/uber/h3-go/pull/183">Map grid</a> and <a href="https://github.com/uber/causalml/pull/1260">cause-and-effect</a> libraries<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>Uber</b><br>Fixed <a href="https://github.com/uber/h3-go/pull/183">map areas near the North Pole</a>, <a href="https://github.com/uber/h3-js/pull/257">silent path errors</a> and <a href="https://github.com/uber/causalml/pull/1260">test data leaking into training</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Auber&amp;type=pullrequests"><b>3</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/mistral-ai-icon.svg" width="28" alt="Mistral AI logo"></td>
-<td><b>Mistral AI</b><br><a href="https://github.com/mistralai/mistral-common/pull/588">Image preparation for AI models</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>Mistral AI</b><br><a href="https://github.com/mistralai/mistral-common/pull/588">Stopped transparent images getting the wrong background before reaching an AI model</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amistralai&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
 </tr>
 </table>
@@ -223,7 +223,7 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 <table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/microsoft-icon.svg" width="28" alt="Microsoft logo"></td>
-<td><b>Microsoft</b><br><a href="https://github.com/microsoft/edit/pull/1009">Text editor</a> and <a href="https://github.com/Azure/acr-cli/pull/775">container image cleanup</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td><b>Microsoft</b><br>Fixed a <a href="https://github.com/microsoft/edit/pull/1009">text editor crash that lost unsaved work</a> and <a href="https://github.com/Azure/acr-cli/pull/775">unsafe image cleanup input</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>2</b>&nbsp;merged</a></td>
 </tr>
 <tr>
