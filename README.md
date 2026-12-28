@@ -70,6 +70,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <!-- counted: https://github.com/uber/h3-js/pull/257 -->
 
 <!-- counted: https://github.com/GoogleCloudPlatform/knowledge-compiler/pull/59 -->
+<!-- counted: https://github.com/pinterest/thriftcheck/pull/141 -->
 <table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/databricks.svg?color=%23ff3621" width="28" alt="Databricks logo"></td>
@@ -131,7 +132,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/pinterest.svg" width="28" alt="Pinterest logo"></td>
 <td><b>Pinterest</b><br><a href="https://github.com/pinterest/thriftcheck/pull/142">A code checking tool</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&amp;type=pullrequests"><b>2</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/flydotio.svg?color=%238b5cf6" width="28" alt="Fly.io logo"></td>
@@ -278,4 +279,4 @@ Every number is checked against the real records. Of 109 hard questions it got 1
 </tr>
 </table>
 
-More on my [repositories page](https://github.com/iwang-1?tab=repositories).
+More on my [repositories page](https://github.com/iwang-1?tab=repositories&type=source).
