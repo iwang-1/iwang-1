@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland. Trying out different CS projects on GitHub. Software Development Engineer Intern at AWS." width="100%"></a>
+<a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland. Open source fixes merged at Databricks and more. Software Development Engineer Intern at AWS." width="100%"></a>
 
 <p>Open source fixes merged at <a href="#merged-open-source-contributions"><b>Databricks, Netflix, Google, NVIDIA, Apple</b> and more</a>.</p>
 
@@ -134,53 +134,81 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 <!-- counted: https://github.com/NVIDIA/NVSentinel/pull/2874 -->
 <!-- counted: https://github.com/NVIDIA/NVSentinel/pull/2875 -->
 <!-- counted: https://github.com/NVIDIA/aistore/pull/446 -->
+<!-- counted: https://github.com/NVIDIA/aistore/pull/448 -->
 <!-- counted: https://github.com/NVIDIA/cudaq-pulse/pull/1318 -->
 <!-- counted: https://github.com/NVIDIA/cudaq-pulse/pull/923 -->
 <!-- counted: https://github.com/NVIDIA/cudaq-pulse/pull/928 -->
 <!-- counted: https://github.com/Netflix/atlas/pull/2091 -->
+<!-- counted: https://github.com/Netflix/atlas/pull/2092 -->
 <!-- counted: https://github.com/Netflix/spectator/pull/1368 -->
 <!-- counted: https://github.com/Netflix/sureal/pull/70 -->
 <!-- counted: https://github.com/apple/servicetalk/pull/3766 -->
+<!-- counted: https://github.com/apple/swift-nio/pull/3791 -->
+<!-- counted: https://github.com/confluentinc/confluent-kafka-go/pull/1658 -->
+<!-- counted: https://github.com/databricks/sjsonnet/pull/1129 -->
 <!-- counted: https://github.com/databricks/sjsonnet/pull/1130 -->
 <!-- counted: https://github.com/databrickslabs/ontobricks/pull/390 -->
+<!-- counted: https://github.com/discord/discord-api-docs/pull/8801 -->
+<!-- counted: https://github.com/doordash-oss/oapi-codegen-dd/pull/213 -->
 <!-- counted: https://github.com/google/go-cloud/pull/3928 -->
 <!-- counted: https://github.com/google/go-github/pull/4899 -->
 <!-- counted: https://github.com/google/keep-sorted/pull/162 -->
+<!-- counted: https://github.com/google/pprof/pull/1083 -->
+<!-- counted: https://github.com/ludwig-ai/ludwig/pull/4312 -->
+<!-- counted: https://github.com/makenotion/notion-sdk-js/pull/858 -->
 <!-- counted: https://github.com/meta/ThreatExchange/pull/2163 -->
+<!-- counted: https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f -->
+<!-- counted: https://github.com/microsoft/edit/pull/1009 -->
 <!-- counted: https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b -->
 <!-- counted: https://github.com/microsoft/mimalloc/pull/1491 -->
+<!-- counted: https://github.com/mistralai/mistral-common/pull/588 -->
+<!-- counted: https://github.com/ossf/cve-bin-tool/pull/6251 -->
+<!-- counted: https://github.com/pinterest/thriftcheck/pull/142 -->
+<!-- counted: https://github.com/spotify/luigi/pull/3494 -->
+<!-- counted: https://github.com/superfly/flyctl/pull/6337 -->
 <!-- counted: https://github.com/superfly/flyctl/pull/6441 -->
 <!-- counted: https://github.com/superfly/flyctl/pull/6448 -->
+<!-- counted: https://github.com/uber/causalml/pull/1260 -->
 <!-- counted: https://github.com/uber/h3-go/pull/183 -->
 <!-- counted: https://github.com/uber/h3-js/pull/257 -->
 
-| Company | Highlight | Merged |
-|:--|:--|:-:|
-| **Databricks** | [Stopped a config language accepting mistakes](https://github.com/databricks/sjsonnet/pull/1129) | [3](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adatabricks+org%3Adatabrickslabs&type=pullrequests) |
-| **Netflix** | [Fixed a data storage bug in monitoring](https://github.com/Netflix/atlas/pull/2092) | [4](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANetflix&type=pullrequests) |
-| **Google** | [Fixed a profiler dropping matching entries](https://github.com/google/pprof/pull/1083) | [4](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle&type=pullrequests) |
-| **NVIDIA** | [Fixed storage losing part of an upload](https://github.com/NVIDIA/aistore/pull/448) | [11](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANVIDIA+org%3ANVIDIA-NeMo&type=pullrequests) |
-| **Apple** | [Fixed a randomly failing networking test](https://github.com/apple/swift-nio/pull/3791) | [2](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aapple&type=pullrequests) |
-| **Meta** | [Fixed a 2036 date turning into 1900](https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Ameta&type=pullrequests) |
-| **Uber** | [Fixed test data leaking into training](https://github.com/uber/causalml/pull/1260) | [3](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Auber&type=pullrequests) |
-| **Mistral&nbsp;AI** | [Fixed wrong image backgrounds for models](https://github.com/mistralai/mistral-common/pull/588) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amistralai&type=pullrequests) |
-| **Microsoft** | [Fixed a crash that lost unsaved work](https://github.com/microsoft/edit/pull/1009) | [2](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&type=pullrequests) |
+<table width="100%">
+<tr>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adatabricks+org%3Adatabrickslabs&amp;type=pullrequests"><b>Databricks</b><br>3&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANetflix&amp;type=pullrequests"><b>Netflix</b><br>4&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle&amp;type=pullrequests"><b>Google</b><br>4&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANVIDIA+org%3ANVIDIA-NeMo&amp;type=pullrequests"><b>NVIDIA</b><br>11&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aapple&amp;type=pullrequests"><b>Apple</b><br>2&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Ameta&amp;type=pullrequests"><b>Meta</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Auber&amp;type=pullrequests"><b>Uber</b><br>3&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amistralai&amp;type=pullrequests"><b>Mistral&nbsp;AI</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+</tr>
+</table>
 
 <details>
 <summary><b>More companies and projects</b></summary>
 <br>
 
-| Company | Highlight | Merged |
-|:--|:--|:-:|
-| **Spotify** | [Fixed saved settings failing to load](https://github.com/spotify/luigi/pull/3494) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aspotify&type=pullrequests) |
-| **Pinterest** | [Fixed default settings being skipped](https://github.com/pinterest/thriftcheck/pull/142) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&type=pullrequests) |
-| **Fly.io** | [Fixed secrets being cut off at a # sign](https://github.com/superfly/flyctl/pull/6337) | [3](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Asuperfly&type=pullrequests) |
-| **Discord** | [Fixed invalid examples in the API docs](https://github.com/discord/discord-api-docs/pull/8801) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adiscord&type=pullrequests) |
-| **Notion** | [Fixed query settings being dropped](https://github.com/makenotion/notion-sdk-js/pull/858) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amakenotion&type=pullrequests) |
-| **DoorDash** | [Fixed a code generator dropping an option](https://github.com/doordash-oss/oapi-codegen-dd/pull/213) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adoordash-oss&type=pullrequests) |
-| **Confluent** | [Fixed stale data kept after deletion](https://github.com/confluentinc/confluent-kafka-go/pull/1658) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aconfluentinc&type=pullrequests) |
-| **OpenSSF** | [Fixed a security scanner skipping packages](https://github.com/ossf/cve-bin-tool/pull/6251) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aossf&type=pullrequests) |
-| **ludwig-ai** | [Fixed wrong fractions in logged times](https://github.com/ludwig-ai/ludwig/pull/4312) | [1](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aludwig-ai&type=pullrequests) |
-| **UMD&nbsp;Observatory** | [Fixed an astronomy data archive website](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | [4](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Awarnerem&type=pullrequests) |
+<table width="100%">
+<tr>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>Microsoft</b><br>2&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aspotify&amp;type=pullrequests"><b>Spotify</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&amp;type=pullrequests"><b>Pinterest</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Asuperfly&amp;type=pullrequests"><b>Fly.io</b><br>3&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adiscord&amp;type=pullrequests"><b>Discord</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amakenotion&amp;type=pullrequests"><b>Notion</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adoordash-oss&amp;type=pullrequests"><b>DoorDash</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aconfluentinc&amp;type=pullrequests"><b>Confluent</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aossf&amp;type=pullrequests"><b>OpenSSF</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aludwig-ai&amp;type=pullrequests"><b>Ludwig</b><br>1&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+<td align="center" width="25%"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Awarnerem&amp;type=pullrequests"><b>UMD&nbsp;Observatory</b><br>4&nbsp;merged</a><br><img src="assets/spacer.svg" width="200" height="1" alt=""></td>
+</tr>
+</table>
 
 </details>
