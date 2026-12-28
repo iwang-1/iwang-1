@@ -2,6 +2,8 @@
 
 <a href="https://iwang-1.github.io/"><img src="assets/hero.svg" alt="Ivan Wang. Computer Science Honors, University of Maryland. Trying out different CS projects on GitHub. Software Development Engineer Intern at AWS." width="100%"></a>
 
+<p>Open source fixes merged at <a href="#open-source-and-research"><b>Databricks, Google, NVIDIA, Apple, Meta, Microsoft, Netflix</b> and more</a>.</p>
+
 <p>
   <img alt="AWS SDE Intern, Summer 2026" src="https://img.shields.io/badge/AWS-SDE_Intern_·_Summer_2026-A6431E?labelColor=7A2F14&style=for-the-badge&logo=amazonwebservices&logoColor=white">
   <img alt="UMD Computer Science Honors" src="https://img.shields.io/badge/UMD-Computer_Science_Honors-3D6FE0?labelColor=2A4FA8&style=for-the-badge">
@@ -124,53 +126,55 @@ Every number is checked against the real records. Of 109 hard questions it got 1
 More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 
 ## Open source and research
-<!-- already covered by another row: https://github.com/NVIDIA/cudaq-pulse/pull/928 -->
+<!-- counted: https://github.com/Azure/acr-cli/pull/775 -->
+<!-- counted: https://github.com/NVIDIA-NeMo/Automodel/pull/5524 -->
+<!-- counted: https://github.com/NVIDIA/AutoFA/pull/92 -->
+<!-- counted: https://github.com/NVIDIA/AutoFA/pull/93 -->
+<!-- counted: https://github.com/NVIDIA/NVSentinel/pull/2874 -->
+<!-- counted: https://github.com/NVIDIA/NVSentinel/pull/2875 -->
+<!-- counted: https://github.com/NVIDIA/aistore/pull/446 -->
+<!-- counted: https://github.com/NVIDIA/cudaq-pulse/pull/1318 -->
+<!-- counted: https://github.com/NVIDIA/cudaq-pulse/pull/923 -->
+<!-- counted: https://github.com/NVIDIA/cudaq-pulse/pull/928 -->
+<!-- counted: https://github.com/Netflix/atlas/pull/2091 -->
+<!-- counted: https://github.com/Netflix/spectator/pull/1368 -->
+<!-- counted: https://github.com/databricks/sjsonnet/pull/1130 -->
+<!-- counted: https://github.com/google/go-cloud/pull/3928 -->
+<!-- counted: https://github.com/google/keep-sorted/pull/162 -->
+<!-- counted: https://github.com/microsoft/mimalloc/pull/1491 -->
+<!-- counted: https://github.com/superfly/flyctl/pull/6441 -->
+<!-- counted: https://github.com/superfly/flyctl/pull/6448 -->
+<!-- counted: https://github.com/uber/h3-js/pull/257 -->
 
-| Where | Fix | Status |
+| Where | Highlight | Merged |
 |---|---|---|
-| **Apple**<br>[servicetalk](https://github.com/apple/servicetalk/pull/3766) | Removed outdated workaround code from a networking library. | Merged |
-| **NVIDIA**<br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/923) | Made quantum register objects print in a readable form, and made wrong option types give a clear error. | Merged |
-| **Meta**<br>[time](https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f) | Fixed an NTP rollover bug that could turn a 2036 timestamp into a date in 1900. | Merged |
-| **Uber**<br>[h3-go](https://github.com/uber/h3-go/pull/183) | Fixed a rounding error in area measurements near the North Pole. | Merged |
-| **Microsoft**<br>[Edit](https://github.com/microsoft/edit/pull/1009) | Fixed a bug where certain input made the text editor crash and lose unsaved work. | Merged |
-| **Confluent**<br>[confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go/pull/1658) | Fixed old cached data being kept after a schema was deleted. | Merged |
-| **Notion**<br>[notion-sdk-js](https://github.com/makenotion/notion-sdk-js/pull/858) | Fixed query settings being silently dropped from requests. | Merged |
-| **DoorDash**<br>[oapi-codegen-dd](https://github.com/doordash-oss/oapi-codegen-dd/pull/213) | Fixed a code generator dropping the word “null” when it was a valid option. | Merged |
-| **Spotify**<br>[luigi](https://github.com/spotify/luigi/pull/3494) | Fixed saved list values with true, none or dictionary items failing to load. | Merged |
-| **OpenSSF**<br>[cve-bin-tool](https://github.com/ossf/cve-bin-tool/pull/6251) | Fixed a security scanner skipping some Debian packages when reading a package list. | Merged |
-| **Fly.io**<br>[flyctl](https://github.com/superfly/flyctl/pull/6337) | Fixed a command line tool cutting a secret's value off at the first # sign when importing secrets. | Merged |
-| **Fly.io**<br>[flyctl](https://github.com/superfly/flyctl/pull/6441) | Fixed a crash when the tool read a version number with an empty part. | Merged |
-| **Discord**<br>[discord-api-docs](https://github.com/discord/discord-api-docs/pull/8801) | Fixed invalid JSON in three examples in the API documentation. | Merged |
-| **Mistral AI**<br>[mistral-common](https://github.com/mistralai/mistral-common/pull/588) | Fixed PNG images with a transparent color showing the wrong background when prepared for a model. | Merged |
-| **Apple**<br>[swift-nio](https://github.com/apple/swift-nio/pull/3791) | Fixed a test in a networking library that failed at random. | Merged |
-| **NVIDIA**<br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/1318) | Fixed a complex-number waveform silently losing its imaginary part. | Merged |
-| **UMD Observatory**<br>[Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Fixes accepted into a website that archives 50,000+ astronomy records. | Merged |
-| **Microsoft**<br>[mimalloc](https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b) | Reported undefined behavior in Microsoft’s memory allocator on ARM. The maintainer fixed it and credited [my PR](https://github.com/microsoft/mimalloc/pull/1491). | Fixed |
-| **Google**<br>[keep-sorted](https://github.com/google/keep-sorted/pull/162) | Fixed a sorting tool changing its own default settings while reading one file. | Merged |
-| **Fly.io**<br>[flyctl](https://github.com/superfly/flyctl/pull/6448) | Made Fly’s command line tool reject negative memory sizes. | Merged |
-| **Google**<br>[pprof](https://github.com/google/pprof/pull/1083) | Fixed a performance profiler dropping entries that matched the user’s filter. | Merged |
-| **ludwig-ai**<br>[ludwig](https://github.com/ludwig-ai/ludwig/pull/4312) | Fixed logged run times losing zeros, which showed the wrong fraction of a second. | Merged |
-| **Google**<br>[go-cloud](https://github.com/google/go-cloud/pull/3928) | Let Google's in-memory test database save lists, nested data and times to a file. | Merged |
-| **Google**<br>[go-github](https://github.com/google/go-github/pull/4899) | Fixed Google's GitHub library failing when a list of access tokens was requested without options. | Merged |
-| **Azure**<br>[acr-cli](https://github.com/Azure/acr-cli/pull/775) | Made Azure's image cleanup tool reject an age limit it cannot read. | Merged |
-| **Meta**<br>[ThreatExchange](https://github.com/meta/ThreatExchange/pull/2163) | Made Meta's abuse detection library remove image fingerprints that were withdrawn or deleted. | Merged |
-| **NVIDIA**<br>[aistore](https://github.com/NVIDIA/aistore/pull/448) | Fixed NVIDIA's storage system losing a file part that was uploaded again. | Merged |
-| **NVIDIA**<br>[aistore](https://github.com/NVIDIA/aistore/pull/446) | Fixed NVIDIA's storage system leaving an upload locked after a missing part. | Merged |
-| **Netflix**<br>[spectator](https://github.com/Netflix/spectator/pull/1368) | Fixed Netflix's metrics library mishandling replies that have a length but no body. | Merged |
-| **NVIDIA-NeMo**<br>[Automodel](https://github.com/NVIDIA-NeMo/Automodel/pull/5524) | Made NVIDIA's model training toolkit keep a model's reasoning when regenerating answers. | Merged |
-| **NVIDIA-NeMo**<br>[Automodel](https://github.com/NVIDIA-NeMo/Automodel/pull/5522) | Fixed captions being paired with the wrong video or image when file names repeated. | Merged |
-| **Uber**<br>[h3-js](https://github.com/uber/h3-js/pull/257) | Made Uber's map grid library report an error when it cannot draw a path. | Merged |
-| **Uber**<br>[causalml](https://github.com/uber/causalml/pull/1260) | Fixed test data leaking into training in one of Uber's cause and effect benchmarks. | Merged |
-| **databrickslabs**<br>[ontobricks](https://github.com/databrickslabs/ontobricks/pull/390) | Kept data types valid when Databricks data rules are saved and loaded. | Merged |
-| **NVIDIA**<br>[NVSentinel](https://github.com/NVIDIA/NVSentinel/pull/2875) | Made a failed Google Cloud machine restart get reported as failed. | Merged |
-| **NVIDIA**<br>[NVSentinel](https://github.com/NVIDIA/NVSentinel/pull/2874) | Made a health monitor retry a time period after a failed AWS check. | Merged |
-| **NVIDIA**<br>[AutoFA](https://github.com/NVIDIA/AutoFA/pull/93) | Stopped half-converted training datasets from being published. | Merged |
-| **NVIDIA**<br>[AutoFA](https://github.com/NVIDIA/AutoFA/pull/92) | Kept each record's input when training records have different shapes. | Merged |
-| **pinterest**<br>[thriftcheck](https://github.com/pinterest/thriftcheck/pull/142) | Fixed Pinterest's code checking tool skipping its default settings when there is no settings file. | Merged |
-| **Netflix**<br>[atlas](https://github.com/Netflix/atlas/pull/2091) | Fixed a trend line in Netflix's monitoring system staying wrong after one very large value. | Merged |
-| **databricks**<br>[sjsonnet](https://github.com/databricks/sjsonnet/pull/1129) | Made Databricks' configuration language reject extra entries that were silently accepted. | Merged |
-| **databricks**<br>[sjsonnet](https://github.com/databricks/sjsonnet/pull/1130) | Made Databricks' configuration language reject the same name being defined twice. | Merged |
-| **Netflix**<br>[atlas](https://github.com/Netflix/atlas/pull/2092) | Fixed a data storage bug in Netflix's monitoring system for certain sizes. | Merged |
-| **Netflix**<br>[sureal](https://github.com/Netflix/sureal/pull/70) | Fixed Netflix's video quality scoring tool matching settings to the wrong videos. | Merged |
-| **Netflix, Snowflake, Datadog**<br>[Other projects](https://github.com/search?q=author%3Aiwang-1+-user%3Aiwang-1+is%3Apr+is%3Aopen&type=pullrequests) | Bug fixes sent to open source projects, including ones at Google, Meta, Datadog, Pinterest and others. | In&nbsp;review |
+| **Databricks**<br>[sjsonnet](https://github.com/databricks/sjsonnet/pull/1129) · [ontobricks](https://github.com/databrickslabs/ontobricks/pull/390) | Made a configuration language reject mistakes it used to accept silently. | [3 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adatabricks+org%3Adatabrickslabs&type=pullrequests) |
+| **Google**<br>[pprof](https://github.com/google/pprof/pull/1083) · [go-github](https://github.com/google/go-github/pull/4899) | Fixed a performance profiler dropping entries that matched the user’s filter. | [4 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle&type=pullrequests) |
+| **NVIDIA**<br>[aistore](https://github.com/NVIDIA/aistore/pull/448) · [Automodel](https://github.com/NVIDIA-NeMo/Automodel/pull/5522) | Fixed a storage system losing part of a file that was uploaded again. | [11 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANVIDIA+org%3ANVIDIA-NeMo&type=pullrequests) |
+| **Apple**<br>[swift-nio](https://github.com/apple/swift-nio/pull/3791) · [servicetalk](https://github.com/apple/servicetalk/pull/3766) | Fixed a randomly failing test and removed outdated code in two networking libraries. | [2 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aapple&type=pullrequests) |
+| **Meta**<br>[time](https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f) · [ThreatExchange](https://github.com/meta/ThreatExchange/pull/2163) | Fixed a time-sync bug that could turn a date in 2036 into one in 1900. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Ameta&type=pullrequests) |
+| **Microsoft**<br>[Edit](https://github.com/microsoft/edit/pull/1009) · [mimalloc](https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b) | Fixed a text editor crash that lost unsaved work. Also reported a memory allocator bug, which the maintainer fixed and credited. | [2 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&type=pullrequests) |
+| **Netflix**<br>[atlas](https://github.com/Netflix/atlas/pull/2092) · [sureal](https://github.com/Netflix/sureal/pull/70) | Fixed a data storage bug in a monitoring system. | [4 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANetflix&type=pullrequests) |
+| **Uber**<br>[causalml](https://github.com/uber/causalml/pull/1260) · [h3-go](https://github.com/uber/h3-go/pull/183) | Fixed test data leaking into training in a benchmark. | [3 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Auber&type=pullrequests) |
+| **Still open**<br>[All open pull requests](https://github.com/search?q=author%3Aiwang-1+-user%3Aiwang-1+is%3Apr+is%3Aopen&type=pullrequests) | Bug fixes sent to open source projects, including ones at Google, Meta, Datadog, Pinterest and others. | In&nbsp;review |
 | **Research**<br>[Quantum language research](https://github.com/iwang-1/qnlp-optimizers) | A team project comparing ways to train quantum computing models to sort sentences into categories. I prepared the data, ran the experiments and wrote the documentation. | Research |
+
+<details>
+<summary><b>More companies and projects</b></summary>
+<br>
+
+| Where | Highlight | Merged |
+|---|---|---|
+| **Mistral AI**<br>[mistral-common](https://github.com/mistralai/mistral-common/pull/588) | Fixed some images showing the wrong background when prepared for a model. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amistralai&type=pullrequests) |
+| **Spotify**<br>[luigi](https://github.com/spotify/luigi/pull/3494) | Fixed some saved list settings failing to load. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aspotify&type=pullrequests) |
+| **Pinterest**<br>[thriftcheck](https://github.com/pinterest/thriftcheck/pull/142) | Fixed default settings being skipped when there is no settings file. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&type=pullrequests) |
+| **Fly.io**<br>[flyctl](https://github.com/superfly/flyctl/pull/6337) | Fixed secrets being cut off at the first # sign. | [3 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Asuperfly&type=pullrequests) |
+| **Discord**<br>[discord-api-docs](https://github.com/discord/discord-api-docs/pull/8801) | Fixed invalid examples in the API documentation. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adiscord&type=pullrequests) |
+| **Notion**<br>[notion-sdk-js](https://github.com/makenotion/notion-sdk-js/pull/858) | Fixed query settings being silently dropped. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amakenotion&type=pullrequests) |
+| **DoorDash**<br>[oapi-codegen-dd](https://github.com/doordash-oss/oapi-codegen-dd/pull/213) | Fixed a code generator dropping a valid option. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Adoordash-oss&type=pullrequests) |
+| **Confluent**<br>[confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go/pull/1658) | Fixed old cached data being kept after deletion. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aconfluentinc&type=pullrequests) |
+| **OpenSSF**<br>[cve-bin-tool](https://github.com/ossf/cve-bin-tool/pull/6251) | Fixed a security scanner skipping some packages. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aossf&type=pullrequests) |
+| **ludwig-ai**<br>[ludwig](https://github.com/ludwig-ai/ludwig/pull/4312) | Fixed logged run times showing the wrong fraction of a second. | [1 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aludwig-ai&type=pullrequests) |
+| **UMD Observatory**<br>[Data archive](https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged) | Fixes to a website that archives 50,000+ astronomy records. | [4 merged](https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Awarnerem&type=pullrequests) |
+
+</details>
