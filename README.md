@@ -187,7 +187,7 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/google-icon.svg" width="28" alt="Google logo"></td>
 <td><b>Google</b><br><a href="https://github.com/google/pprof/pull/1083">Profiler</a>, <a href="https://github.com/google/go-cloud/pull/3928">cloud storage</a> and <a href="https://github.com/google/go-github/pull/4899">developer libraries</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle&amp;type=pullrequests"><b>4</b>&nbsp;merged</a></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle+org%3AGoogleCloudPlatform&amp;type=pullrequests"><b>5</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/nvidia.svg?color=%2376b900" width="28" alt="NVIDIA logo"></td>
@@ -275,11 +275,6 @@ More on my [repositories page](https://github.com/iwang-1?tab=repositories).
 <td align="center" width="56">🔭</td>
 <td><b>UMD Observatory</b><br><a href="https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged">Astronomy data archive website</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Awarnerem&amp;type=pullrequests"><b>4</b>&nbsp;merged</a></td>
-</tr>
-<tr>
-<td align="center" width="56"><img src="https://github.com/GoogleCloudPlatform.png?size=96" width="28" alt="GoogleCloudPlatform logo"></td>
-<td><b>GoogleCloudPlatform</b><br>knowledge-compiler<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3AGoogleCloudPlatform&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
 </tr>
 </table>
 
