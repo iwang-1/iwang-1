@@ -78,6 +78,8 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <!-- counted: https://github.com/GoogleChromeLabs/bubblewrap/pull/1100 -->
 <!-- counted: https://github.com/pinterest/thriftcheck/pull/140 -->
 <!-- counted: https://github.com/supabase-community/postgrest-go/pull/112 -->
+<!-- counted: https://github.com/NVIDIA/multi-storage-client/pull/353 -->
+<!-- counted: https://github.com/NVIDIA/cloudai/pull/1203 -->
 <table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/databricks.svg?color=%23ff3621" width="28" alt="Databricks logo"></td>
@@ -97,7 +99,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/nvidia.svg?color=%2376b900" width="28" alt="NVIDIA logo"></td>
 <td><b>NVIDIA</b><br>Fixed <a href="https://github.com/NVIDIA/aistore/pull/448">lost upload data</a>, <a href="https://github.com/NVIDIA-NeMo/Automodel/pull/5522">AI training inputs</a>, <a href="https://github.com/NVIDIA/NVSentinel/pull/2874">GPU health checks</a> and <a href="https://github.com/NVIDIA/cudaq-pulse/pull/1318">quantum code errors</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANVIDIA+org%3ANVIDIA-NeMo&amp;type=pullrequests"><b>11</b>&nbsp;merged</a></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANVIDIA+org%3ANVIDIA-NeMo&amp;type=pullrequests"><b>13</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/apple.svg?color=%238b949e" width="28" alt="Apple logo"></td>
