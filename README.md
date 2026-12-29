@@ -71,6 +71,9 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 <!-- counted: https://github.com/GoogleCloudPlatform/knowledge-compiler/pull/59 -->
 <!-- counted: https://github.com/pinterest/thriftcheck/pull/141 -->
+<!-- counted: https://github.com/Netflix/sureal/pull/69 -->
+<!-- counted: https://github.com/Azure/AppConfiguration-JavaScriptProvider/pull/388 -->
+<!-- counted: https://github.com/Azure/AppConfiguration-JavaScriptProvider/pull/387 -->
 <table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/databricks.svg?color=%23ff3621" width="28" alt="Databricks logo"></td>
@@ -80,7 +83,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/netflix.svg?color=%23e50914" width="28" alt="Netflix logo"></td>
 <td><b>Netflix</b><br>Fixed <a href="https://github.com/Netflix/atlas/pull/2092">monitoring data bugs</a>, <a href="https://github.com/Netflix/spectator/pull/1368">web request metrics</a> and <a href="https://github.com/Netflix/sureal/pull/70">video quality scoring</a> settings<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANetflix&amp;type=pullrequests"><b>4</b>&nbsp;merged</a></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ANetflix&amp;type=pullrequests"><b>5</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/google-icon.svg" width="28" alt="Google logo"></td>
@@ -122,7 +125,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/microsoft-icon.svg" width="28" alt="Microsoft logo"></td>
 <td><b>Microsoft</b><br>Fixed a <a href="https://github.com/microsoft/edit/pull/1009">text editor crash that lost unsaved work</a> and <a href="https://github.com/Azure/acr-cli/pull/775">unsafe image cleanup input</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>2</b>&nbsp;merged</a></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>4</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/spotify-icon.svg" width="28" alt="Spotify logo"></td>
