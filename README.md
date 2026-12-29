@@ -74,6 +74,10 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <!-- counted: https://github.com/Netflix/sureal/pull/69 -->
 <!-- counted: https://github.com/Azure/AppConfiguration-JavaScriptProvider/pull/388 -->
 <!-- counted: https://github.com/Azure/AppConfiguration-JavaScriptProvider/pull/387 -->
+<!-- counted: https://github.com/Azure/azure-kusto-go/pull/396 -->
+<!-- counted: https://github.com/GoogleChromeLabs/bubblewrap/pull/1100 -->
+<!-- counted: https://github.com/pinterest/thriftcheck/pull/140 -->
+<!-- counted: https://github.com/supabase-community/postgrest-go/pull/112 -->
 <table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/databricks.svg?color=%23ff3621" width="28" alt="Databricks logo"></td>
@@ -87,8 +91,8 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/google-icon.svg" width="28" alt="Google logo"></td>
-<td><b>Google</b><br>Fixed bugs in a <a href="https://github.com/google/pprof/pull/1083">profiler</a>, <a href="https://github.com/google/go-cloud/pull/3928">cloud storage</a>, a <a href="https://github.com/google/go-github/pull/4899">GitHub library</a> and <a href="https://github.com/GoogleCloudPlatform/knowledge-compiler/pull/59">slide text extraction</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle+org%3AGoogleCloudPlatform&amp;type=pullrequests"><b>5</b>&nbsp;merged</a></td>
+<td><b>Google</b><br>Fixed bugs in a <a href="https://github.com/google/pprof/pull/1083">profiler</a>, <a href="https://github.com/google/go-cloud/pull/3928">cloud storage</a>, a <a href="https://github.com/google/go-github/pull/4899">GitHub library</a>, a <a href="https://github.com/GoogleChromeLabs/bubblewrap/pull/1100">web app packaging tool</a> and <a href="https://github.com/GoogleCloudPlatform/knowledge-compiler/pull/59">slide text extraction</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Agoogle+org%3AGoogleCloudPlatform+org%3AGoogleChromeLabs&amp;type=pullrequests"><b>6</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/nvidia.svg?color=%2376b900" width="28" alt="NVIDIA logo"></td>
@@ -125,7 +129,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/microsoft-icon.svg" width="28" alt="Microsoft logo"></td>
 <td><b>Microsoft</b><br>Fixed a <a href="https://github.com/microsoft/edit/pull/1009">text editor crash that lost unsaved work</a> and <a href="https://github.com/Azure/acr-cli/pull/775">unsafe image cleanup input</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>4</b>&nbsp;merged</a></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>5</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/spotify-icon.svg" width="28" alt="Spotify logo"></td>
@@ -135,7 +139,7 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/pinterest.svg" width="28" alt="Pinterest logo"></td>
 <td><b>Pinterest</b><br><a href="https://github.com/pinterest/thriftcheck/pull/142">A code checking tool</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&amp;type=pullrequests"><b>2</b>&nbsp;merged</a></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Apinterest&amp;type=pullrequests"><b>3</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/flydotio.svg?color=%238b5cf6" width="28" alt="Fly.io logo"></td>
@@ -176,6 +180,11 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <td align="center" width="56">🔭</td>
 <td><b>UMD Observatory</b><br><a href="https://github.com/warnerem/CCD-data-archive/pulls?q=is%3Apr+author%3Aiwang-1+is%3Amerged">Astronomy data archive website</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Awarnerem&amp;type=pullrequests"><b>4</b>&nbsp;merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://api.iconify.design/logos/supabase-icon.svg" width="28" alt="Supabase logo"></td>
+<td><b>Supabase</b><br>Fixed a <a href="https://github.com/supabase-community/postgrest-go/pull/112">database query client that silently dropped filters</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Asupabase-community&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
 </tr>
 </table>
 
