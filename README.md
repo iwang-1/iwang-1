@@ -54,6 +54,8 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <!-- counted: https://github.com/ludwig-ai/ludwig/pull/4312 -->
 <!-- counted: https://github.com/makenotion/notion-sdk-js/pull/858 -->
 <!-- counted: https://github.com/meta/ThreatExchange/pull/2163 -->
+<!-- counted: https://github.com/meta/memlab/pull/194 -->
+<!-- counted: https://github.com/meta/memlab/pull/195 -->
 <!-- counted: https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f -->
 <!-- counted: https://github.com/microsoft/edit/pull/1009 -->
 <!-- counted: https://github.com/microsoft/mimalloc/commit/9743b25882d969954bfec606a50819b911ff848b -->
@@ -80,6 +82,11 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <!-- counted: https://github.com/supabase-community/postgrest-go/pull/112 -->
 <!-- counted: https://github.com/NVIDIA/multi-storage-client/pull/353 -->
 <!-- counted: https://github.com/NVIDIA/cloudai/pull/1203 -->
+<!-- counted: https://github.com/openai/codex-security/pull/4479 -->
+<!-- counted: https://github.com/microsoft/lage/pull/1304 -->
+<!-- counted: https://github.com/microsoft/lage/pull/1302 -->
+<!-- counted: https://github.com/microsoft/lage/pull/1303 -->
+<!-- counted: https://github.com/microsoft/lage/pull/1301 -->
 <table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/databricks.svg?color=%23ff3621" width="28" alt="Databricks logo"></td>
@@ -114,9 +121,14 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 
 <table>
 <tr>
+<td align="center" width="56"><img src="https://api.iconify.design/simple-icons/openai.svg?color=%238b949e" width="28" alt="OpenAI logo"></td>
+<td><b>OpenAI</b><br>Fixed <a href="https://github.com/openai/codex-security/pull/4479">version ranges in security advisories</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aopenai&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
+</tr>
+<tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/meta-icon.svg" width="28" alt="Meta logo"></td>
-<td><b>Meta</b><br><a href="https://github.com/meta/ThreatExchange/pull/2163">Removes withdrawn image fingerprints</a> and stops a <a href="https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f">2036 date turning into 1900</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Ameta&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
+<td><b>Meta</b><br><a href="https://github.com/meta/ThreatExchange/pull/2163">Removes withdrawn image fingerprints</a> and stops a <a href="https://github.com/meta/time/commit/2065462fc5214432207a91c1f961f6f1f7f3a38f">2036 date turning into 1900</a>, plus two fixes to a <a href="https://github.com/meta/memlab/pull/194">memory leak finder</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Aclosed+org%3Ameta&amp;type=pullrequests"><b>4</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/uber.svg?color=%238b949e" width="28" alt="Uber logo"></td>
@@ -130,8 +142,8 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/microsoft-icon.svg" width="28" alt="Microsoft logo"></td>
-<td><b>Microsoft</b><br>Fixed a <a href="https://github.com/microsoft/edit/pull/1009">text editor crash that lost unsaved work</a> and <a href="https://github.com/Azure/acr-cli/pull/775">unsafe image cleanup input</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
-<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>5</b>&nbsp;merged</a></td>
+<td><b>Microsoft</b><br>Fixed a <a href="https://github.com/microsoft/edit/pull/1009">text editor crash that lost unsaved work</a>, <a href="https://github.com/microsoft/lage/pull/1302">build tool bugs</a> and <a href="https://github.com/Azure/acr-cli/pull/775">unsafe image cleanup input</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Amicrosoft+org%3AAzure&amp;type=pullrequests"><b>9</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/spotify-icon.svg" width="28" alt="Spotify logo"></td>
