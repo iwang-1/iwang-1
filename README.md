@@ -89,6 +89,8 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <!-- counted: https://github.com/microsoft/lage/pull/1301 -->
 <!-- counted: https://github.com/airbnb/goji-js/pull/365 -->
 <!-- counted: https://github.com/superfly/fly-go/pull/398 -->
+<!-- counted: https://github.com/DataDog/dd-trace-go/pull/6297 -->
+<!-- counted: https://github.com/qdrant/migration/pull/412 -->
 <table>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/databricks.svg?color=%23ff3621" width="28" alt="Databricks logo"></td>
@@ -131,6 +133,11 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <td align="center" width="56"><img src="https://api.iconify.design/simple-icons/airbnb.svg?color=%23ff5a5f" width="28" alt="Airbnb logo"></td>
 <td><b>Airbnb</b><br>Fixed a <a href="https://github.com/airbnb/goji-js/pull/365">styling size bug</a> in a mini app framework<br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aairbnb&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://api.iconify.design/simple-icons/datadog.svg?color=%23632ca6" width="28" alt="Datadog logo"></td>
+<td><b>Datadog</b><br>Fixed a <a href="https://github.com/DataDog/dd-trace-go/pull/6297">monitoring library for Go</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3ADataDog&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
 </tr>
 <tr>
 <td align="center" width="56"><img src="https://api.iconify.design/logos/meta-icon.svg" width="28" alt="Meta logo"></td>
@@ -206,6 +213,11 @@ Outside of work I like mechanical keyboards, rock climbing, and keeping up with 
 <td align="center" width="56"><img src="https://api.iconify.design/logos/supabase-icon.svg" width="28" alt="Supabase logo"></td>
 <td><b>Supabase</b><br>Fixed a <a href="https://github.com/supabase-community/postgrest-go/pull/112">database query client that silently dropped filters</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
 <td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Asupabase-community&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
+</tr>
+<tr>
+<td align="center" width="56"><img src="https://api.iconify.design/simple-icons/qdrant.svg?color=%23dc244c" width="28" alt="Qdrant logo"></td>
+<td><b>Qdrant</b><br>Fixed <a href="https://github.com/qdrant/migration/pull/412">number and date corruption when moving data out of Postgres</a><br><img src="assets/spacer.svg" width="1000" height="1" alt=""></td>
+<td align="center" width="90"><a href="https://github.com/search?q=author%3Aiwang-1+is%3Apr+is%3Amerged+org%3Aqdrant&amp;type=pullrequests"><b>1</b>&nbsp;merged</a></td>
 </tr>
 </table>
 
